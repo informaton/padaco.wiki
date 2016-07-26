@@ -1,1 +1,1 @@
-Welcome to the padaco wiki!
+[[Updating the GUI]]
