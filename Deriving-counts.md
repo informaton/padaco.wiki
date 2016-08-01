@@ -12,8 +12,8 @@ From PADACO's home directory, change to the _debug_ sub folder.
 
 1. Type _**derive**_ into the command window and press _return_.
 
-[[help/derive_screen.png]]
+![](help/derive_screen.png)
 
 1. Open a file
 
-[[help/derive_openFile.png]]
+![](help/derive_openFile.png)
