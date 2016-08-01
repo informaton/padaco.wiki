@@ -19,4 +19,4 @@ From PADACO's home directory, change to the _debug_ sub folder.
 
 ![](https://github.com/informaton/padaco/tree/master/help/derive_openFile.png)
 
-![](help/derive_openFile.png)
+[[https://github.com/informaton/padaco/tree/master/help/derive_openFile.png]]
