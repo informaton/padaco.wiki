@@ -15,8 +15,7 @@
  * (nothing - static method)
 
 ## getDefaultParameters
-* Returns
- 1. pStruct - struct of default parameter values for PAData.  One field of particular interest is **_usageStateRules_** - another struct containing classification parameters.
+* Returns: pStruct - struct of default parameter values for PAData.  One field of particular interest is **_usageStateRules_** - another struct containing classification parameters.
   * pStruct.usageStateRules fields:
   * longClassificationMinimumDurationOfMinutes=15;
   * shortClassificationMinimumDurationOfMinutes = 5;
