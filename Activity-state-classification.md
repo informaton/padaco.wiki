@@ -6,13 +6,15 @@
 
 **tagStruct** - struct codifying different activity states:
 
- * tagStruct.ACTIVE = 35;
- * tagStruct.INACTIVE = 25;
- * tagStruct.NAP  = 20;
- * tagStruct.NREM =  15;
- * tagStruct.REMS = 10;
- * tagStruct.NONWEAR = 5;
- * tagStruct.STUDYOVER = 0;
+ * tagStruct.ACTIVE = 35
+ * tagStruct.INACTIVE = 25
+ * tagStruct.NAP  = 20
+ * tagStruct.NREM =  15
+ * tagStruct.REMS = 10
+ * tagStruct.WEAR = 10
+ * tagStruct.NONWEAR = 5
+ * tagStruct.STUDYOVER = 0
+ * tagStruct.UNKNOWN = -1;
 
 ### Takes
 (nothing - static method)
