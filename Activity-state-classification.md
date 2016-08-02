@@ -4,7 +4,7 @@
 
 * Returns
 
-1. tagStruct - struct codifying different activity states:
+ 1. tagStruct - struct codifying different activity states:
 
  * tagStruct.ACTIVE = 35;
  * tagStruct.INACTIVE = 25;
