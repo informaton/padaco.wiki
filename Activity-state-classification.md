@@ -13,10 +13,12 @@
  * tagStruct.REMS = 10;
  * tagStruct.NONWEAR = 5;
  * tagStruct.STUDYOVER = 0;
+
 ### Takes
 (nothing - static method)
 
 ## getDefaultParameters
+
 ### Returns
 **pStruct** - struct of default parameter values for PAData.  One field of particular interest is **_usageStateRules_** - another struct containing classification parameters.
 
@@ -36,7 +38,7 @@ _pStruct.usageStateRules_ fields:
  * minHoursForStudyOver = 12;% -> this is for classifying state as over.
  * mergeWithinFinalHoursOfStudy = 4;
 
-* Takes
+### Takes
  * (nothing - static method)
 
 ## classifyUsageForAllAxes
