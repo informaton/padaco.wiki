@@ -3,9 +3,9 @@
 ## classifyUsageForAllAxes
 
 * Returns 
-1. didClassify
+ 1. didClassify
 * Takes    
-1. obj - Instance of PAData
+ 1. obj - Instance of PAData
 
 ## classifyUsageState
 
