@@ -4,7 +4,7 @@
 
 ### Returns
 
-1. tagStruct - struct codifying different activity states:
+**tagStruct** - struct codifying different activity states:
 
  * tagStruct.ACTIVE = 35;
  * tagStruct.INACTIVE = 25;
@@ -18,9 +18,9 @@
 
 ## getDefaultParameters
 ### Returns
-1. pStruct - struct of default parameter values for PAData.  One field of particular interest is **_usageStateRules_** - another struct containing classification parameters.
+**pStruct** - struct of default parameter values for PAData.  One field of particular interest is **_usageStateRules_** - another struct containing classification parameters.
 
-pStruct.usageStateRules fields:
+_pStruct.usageStateRules_ fields:
  * longClassificationMinimumDurationOfMinutes=15;
  * shortClassificationMinimumDurationOfMinutes = 5;
  * awakeVsAsleepCountsPerSecondCutoff = 1;  % exceeding the cutoff means you are awake
@@ -41,17 +41,18 @@ pStruct.usageStateRules fields:
 
 ## classifyUsageForAllAxes
 
-* Returns 
+### Returns 
  1. didClassify
-* Takes    
+### Takes    
  1. obj - Instance of PAData
 
 ## classifyUsageState
 
-* Returns
+### Returns
  1. usageVec
  1. usageState
  1. startStopDateNums
-* Takes
+
+### Takes
  1. obj - Instance of PAData
  1. countActivity 
