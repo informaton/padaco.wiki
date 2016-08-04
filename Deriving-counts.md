@@ -20,4 +20,7 @@ From PADACO's home directory, change to the _debug_ sub folder.
 
 1. Open a file
 
-[[https://github.com/informaton/padaco/tree/master/help/derive_openFile.png]]
+
+![](https://github.com/informaton/padaco/blob/master/help/derive_openFile.png)
+
+[[https://github.com/informaton/padaco/blob/master/help/derive_openFile.png]]
