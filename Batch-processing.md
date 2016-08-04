@@ -3,7 +3,7 @@
 
 [[https://github.com/informaton/padaco/blob/master/help/menubar_batchprocess.png]]
 
-1. Adjust batch processing settings
+2. Adjust batch processing settings
 
 [[https://github.com/informaton/padaco/blob/master/help/batchprocess_screen.png]]
 
