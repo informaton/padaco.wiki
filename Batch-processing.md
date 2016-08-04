@@ -1,11 +1,9 @@
 # GUI
 1. Select **Batch Process** from the menubar
+ [[https://github.com/informaton/padaco/blob/master/help/menubar_batchprocess.png]]
 
-[[https://github.com/informaton/padaco/blob/master/help/menubar_batchprocess.png]]
-
-2. Adjust batch processing settings
-
-[[https://github.com/informaton/padaco/blob/master/help/batchprocess_screen.png]]
+1. Adjust batch processing settings
+ [[https://github.com/informaton/padaco/blob/master/help/batchprocess_screen.png]]
 
 # Source code
 ## PABatchTool
