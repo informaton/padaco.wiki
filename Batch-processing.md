@@ -29,6 +29,16 @@ Instantiate's **PABatchTool** from _menuViewmodeBatchCallback()_.
 
 ## PABatchTool
 
+### startBatchProcessCallback()
 
+* Starts the batch process.
+* Sends **BatchToolStarting** event notification which includes current settings.
+* Sets **isRunning** field to _true_.
+* Creates waitbar to display progress and provide option to cancel.
+* Opens and prepare a log file by calling **_prepLogFile_** with current settings.
+* Create output folder structure and output file headers.
+* Process all input files found.
+* Update and close log file.
+* Present any skipped or failed files to the user as a selectable list to copy to the clipboard.
 
  
