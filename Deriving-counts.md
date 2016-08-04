@@ -16,7 +16,7 @@ From PADACO's home directory, change to the _debug_ sub folder.
 
 [[https://github.com/informaton/padaco/tree/master/help/derive_screen.png]]
 
-[[help/derive_screen.png]]
+[[./help/derive_screen.png]]
 
 1. Open a file
 
