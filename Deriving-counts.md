@@ -13,7 +13,9 @@ From PADACO's home directory, change to the _debug_ sub folder.
 1. Type _**derive**_ into the command window and press _return_.
 
 ![](https://github.com/informaton/padaco/tree/master/help/derive_screen.png)
+
 [[https://github.com/informaton/padaco/tree/master/help/derive_screen.png]]
+
 [[help/derive_screen.png]]
 
 1. Open a file
