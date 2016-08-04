@@ -1,6 +1,6 @@
 # GUI
 1. 
-![]([[https://github.com/informaton/padaco/blob/master/help/batchprocess_screen.png]])
+![]([[https://github.com/informaton/padaco/blob/master/help/menubar_batchprocess.png]])
 
 1. 
 [[https://github.com/informaton/padaco/blob/master/help/batchprocess_screen.png]]
