@@ -37,7 +37,7 @@ Returns a structure of PABatchTool default, saveable parameters as a struct.
 
 #### Returns
 
-<b>pStruct</b> A structure of parameters which include the following fields:
+<b><i>pStruct</i></b> A parameter structure with the following fields:
 - sourceDirectory
 - outputDirectory
 - alignment.elapsedStartHours when to start the first measurement
