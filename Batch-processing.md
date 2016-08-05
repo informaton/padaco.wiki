@@ -29,6 +29,26 @@ Instantiate's **PABatchTool** from _menuViewmodeBatchCallback()_.
 
 ## PABatchTool
 
+### function pStruct = getDefaultParameters()
+
+#### Description 
+
+Returns a structure of PABatchTool default, saveable parameters as a struct.
+
+#### Returns
+
+<b>pStruct</b> A structure of parameters which include the following fields:
+- sourceDirectory
+- outputDirectory
+- alignment.elapsedStartHours when to start the first measurement
+- alignment.intervalLengthHours  duration of each interval (in hours) once started
+- frameDurationMinutes
+- featureLabel;
+- logFilename
+- isOutputPathLinked
+- signalTagLine
+
+
 ### startBatchProcessCallback()
 
 * Starts the batch process.
