@@ -7,4 +7,4 @@ To address this, a separate application launcher is created which shows Padaco's
 
 # Code
 
-The launcher source code is written in Swift and currently only available for use with Mac OSX.  It is located in the <i>launcher/</i> subdirectory.
+The launcher source code is written in Swift and currently only available for use with Mac OSX.  It is located in the **<i>launcher/</i>** subdirectory.
