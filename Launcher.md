@@ -1,0 +1,6 @@
+# Introduction
+MATLABs compiled runtime (MCR) environment is loaded as part of the Padaco's application launch which takes as much time as it does to launch MATLAB itself and then running Padaco from the source code. 
+
+Unfortunately, Padaco's splash screen is not shown until after the MCR is loaded into memory, which makes it somewhat useless as the time for Padaco itself to load into memory is negligible on most computers these days.
+
+To address this, a separate application launcher is created which shows Padaco's splash screen and then launches the application; allowing the user to know that something is happening while they wait.
