@@ -12,3 +12,5 @@ The launcher source code is written in Swift and currently only available for us
 ## Updating
 
 [Icons](https://developer.apple.com/library/ios/recipes/xcode_help-image_catalog-1.0/chapters/AddingIconSets2.html)
+
+Menubar - Goto the storyboard and delete just about everything except for the _Padaco_ title.
