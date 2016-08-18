@@ -8,3 +8,7 @@ To address this, a separate application launcher is created which shows Padaco's
 # Code
 
 The launcher source code is written in Swift and currently only available for use with Mac OSX.  It is located in the **<i>launcher/</i>** subdirectory.
+
+## Updating
+
+[Icons](https://developer.apple.com/library/ios/recipes/xcode_help-image_catalog-1.0/chapters/AddingIconSets2.html)
