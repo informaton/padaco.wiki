@@ -15,3 +15,9 @@ From PADACO's home directory, change to the _debug_ sub folder.
 1. Open a file
 ![](https://github.com/informaton/padaco/blob/master/help/derive_openFile.png)
 
+# Source code
+
+* **PADeriver.m** - PADeriver serves as model and controller for count derivation working using Padaco classes.
+ * _initGUI()_ Initializes deriveIt figure 
+* **deriveIt.m** and **deriveIt.fig** - The figure controlled by PADeriver.  This is the GUI display.
+
