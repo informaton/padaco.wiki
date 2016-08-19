@@ -20,10 +20,11 @@ From PADACO's home directory, change to the _debug_ sub folder.
 * **PADeriver.m** - PADeriver serves as model and controller for count derivation working using Padaco classes.
  * _initGUI_() Initializes deriveIt figure 
  * _updatePlots_() Refreshes plots using current GUI settings.
-  1. syncToUI()
-  1. filterData()
-  1. countFilterData()
-  1. plotCounts()
+
+1. syncToUI()
+1. filterData()
+1. countFilterData()
+1. plotCounts()
 
 * **deriveIt.m** and **deriveIt.fig** - The figure controlled by PADeriver.  This is the GUI display.
 
