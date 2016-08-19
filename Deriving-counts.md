@@ -18,6 +18,6 @@ From PADACO's home directory, change to the _debug_ sub folder.
 # Source code
 
 * **PADeriver.m** - PADeriver serves as model and controller for count derivation working using Padaco classes.
- * _initGUI()_ Initializes deriveIt figure 
+ * _initGUI_() Initializes deriveIt figure 
 * **deriveIt.m** and **deriveIt.fig** - The figure controlled by PADeriver.  This is the GUI display.
 
