@@ -25,6 +25,5 @@ From PADACO's home directory, change to the _debug_ sub folder.
 1. filterData()
 1. countFilterData()
 1. plotCounts()
-
 * **deriveIt.m** and **deriveIt.fig** - The figure controlled by PADeriver.  This is the GUI display.
 
