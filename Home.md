@@ -8,13 +8,13 @@
 
 [[Deriving counts]]
 
-# Classess 
+# Classes 
 * [[PABatchTool]]
 * [[PACentroid]]
 * [[PAController]]
 * [[PAData]]
-* [[PAFitBit]]
+* [[PAFitBit]] Incomplete
 * [[PASettings]]
 * [[PASimpleSettings]]
-* [[PAStatTool]]
+* [[PAStatTool]] Serves as Padaco's batch results analysis controller
 * [[PAView]]
