@@ -10,11 +10,11 @@
 
 # Classes 
 * [[PABatchTool]]
-* [[PACentroid]]
+* [[PACentroid]]  Tools for clustering results data produced via Padaco's batch processing.
 * [[PAController]]
 * [[PAData]]
 * [[PAFitBit]] Incomplete
 * [[PASettings]]
 * [[PASimpleSettings]]
-* [[PAStatTool]] Serves as Padaco's batch results analysis controller
+* [[PAStatTool]] Padaco's batch results analysis controller
 * [[PAView]]
