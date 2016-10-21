@@ -4,7 +4,7 @@
 1. [Methods](#methods)
 
 # Overview
-Controller for results view.  Handles loading batch processed results, calculating the selected feature structures, and clustering them as applicable.  
+Controller for results view.  Handles loading batch processed results, calculating the selected feature structures, and clustering them as applicable.  One of the real workhorse methods for clustering display is `plotCentroids`, which handles the upper and lower axes plotting when clustering is being applied.
 
 # Events
 * UserCancel_Event - Fired when user cancels centroid clustering midway.
