@@ -1,8 +1,3 @@
-# Contents
-## Events
-## Properties
-## Methods
-
 # Events
 * UserCancel_Event - Fired when user cancels centroid clustering midway.
 * ProfileFieldSelectionChange_Event - Fired when a profile or database covariate is changed in the analysis figure.
