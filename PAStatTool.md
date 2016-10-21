@@ -1,6 +1,6 @@
 [Events]()
-[Properties][#properties]
-[Methods](#methods)
+[Properties](#properties)
+# [Methods](#methods)
 
 # Events
 * UserCancel_Event - Fired when user cancels centroid clustering midway.
