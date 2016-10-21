@@ -1,6 +1,10 @@
+1. [Overview]()
 1. [Events]()
 1. [Properties]()
 1. [Methods](#methods)
+
+# Overview
+Controller for results view.  Handles loading batch processed results, calculating the selected feature structures, and clustering them as applicable.  
 
 # Events
 * UserCancel_Event - Fired when user cancels centroid clustering midway.
@@ -114,5 +118,14 @@ subjects in centroid c with values found in covariate f.
 
 # Methods
 ## Public
+
+<dl>
+<dt>plotCentroids(this,centroidAndPlotSettings)</dt>
+<dd>Displays most recent centroid data according to gui setttings.
+* this Instance of PAStatTool
+* centroidAndPlotSettings Structure of GUI parameters for configuration and 
+display of centroid data.
+</dd>
+</dl>
 ## Private
 ## Static
