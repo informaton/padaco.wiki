@@ -26,7 +26,7 @@ Struct with key value pairs for clustering:
 - @c clusterMethod Cluster method employed {'kmeans','kmedoids'}
 - @c useDefaultRandomizer = widgetSettings.useDefaultRandomizer;
 - @c initCentroidWithPermutation = settings.initCentroidWithPermutation;
-@note Initialized in the setWidgetSettings() method
+@note Initialized in the `setWidgetSettings` method
 </dd>
 
 <dt>useCache</dt>
@@ -58,7 +58,7 @@ as of the last time the 'Calculate' button was pressed or manipulated.</dd>
 <dt>usageStateStruct</dt>
 <dd>Structure containing Usage Activity feature output by padaco's batch tool. This is used to obtain removal indices when loading data (i.e. non-wear/study over state)</dd>
 <dt>handles</dt>
-<dd>Struct of handles that PAStatTool interacts with.  See initHandles().</dd>
+<dd>Struct of handles that PAStatTool interacts with.  See `initHandles` method.</dd>
 <dt>jhandles</dt>
 <dd>Struct of java component peers to some graphic handles listed
 under @c handles.  Currently only table_profileFields (under the
@@ -112,3 +112,8 @@ subjects in centroid c with values found in covariate f.
 <dd>Struct of fields to use when profiling/describing centroids.  These are names of database fields extracted which are keyed on the subject id's that are members of the centroid of interest.</dd>
 </dt>
 </dl>
+
+# Methods
+## Public
+## Private
+## Static
