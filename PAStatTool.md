@@ -1,3 +1,8 @@
+# Contents
+## Events
+## Properties
+## Methods
+
 # Events
 * UserCancel_Event - Fired when user cancels centroid clustering midway.
 * ProfileFieldSelectionChange_Event - Fired when a profile or database covariate is changed in the analysis figure.
@@ -11,9 +16,6 @@
         
 ## Private
 <dl>
-<dt>RESULTS_CACHE_FILENAME</dt>
-<dd>'results.tmp'</dd>
-
 <dt>resultsDirectory</dt><dd></dd>
 <dt>featuresDirectory</dt><dd></dd>
 <dt>cacheDirectory</dt><dd></dd>
@@ -40,53 +42,49 @@ Struct with key value pairs for clustering:
 <dt>featureInputFilePattern</dt><dd></dd>
 <dt>featureInputFileFieldnames</dt><dd></dd>
 <dt>originalFeatureStruct</dt>
-<dd>        %> Structure of original loaded features, that are a direct
-        %> replication of the data obtained from disk (i.e. without further
-        %> filtering).
+<dd>Structure of original loaded features, that are a direct
+replication of the data obtained from disk (i.e. without further
+filtering).
 </dd>
 <dt>originalWidgetSettings</dt>
 <dd>Structure initialized to input widget settings when passed to
-        %> the constructor (and is empty otherwise).  This is used to
-        %> 'reset' parameters and keep track of time start and stop
-        %> selection fields which are not initialized until after data has
-        %> been load (i.e. and populates the dropdown menus.</dd>
+the constructor (and is empty otherwise).  This is used to
+'reset' parameters and keep track of time start and stop
+selection fields which are not initialized until after data has
+been load (i.e. and populates the dropdown menus.</dd>
 <dt>featureStruct</dt>
 <dd>structure loaded features which is as current or as in sync with the gui settings 
-        %> as of the last time the 'Calculate' button was pressed.
-        %> manipulated </dd>
+as of the last time the 'Calculate' button was pressed or manipulated.</dd>
 <dt>usageStateStruct</dt>
-<dd>        %> structure containing Usage Activity feature output by padaco's batch tool.
-        %> This is used to obtain removal indices when loading data (i.e.
-        %> non-wear/study over state)</dd>
+<dd>Structure containing Usage Activity feature output by padaco's batch tool. This is used to obtain removal indices when loading data (i.e. non-wear/study over state)</dd>
 <dt>handles</dt>
-<dd> %> struct of handles that PAStatTool interacts with.  See
-        %> initHandles()</dd>
+<dd>Struct of handles that PAStatTool interacts with.  See initHandles().</dd>
 <dt>jhandles</dt>
-<dd> Struct of java component peers to some graphic handles listed
-        %> under @c handles.  Currently only table_profileFields (under the
-        %> analysis figure) is included.</dd>
+<dd>Struct of java component peers to some graphic handles listed
+under @c handles.  Currently only table_profileFields (under the
+analysis figure) is included.</dd>
 <dt>base</dt>
 <dd>struct of base (all possible) parameter values that can be set</dd>
 <dt>featureTypes</dt><dd></dd>
 <dt>featureDescriptions</dt><dd></dd>
  <dt>canPlot</dt>
-<dd>@brief boolean set to true if result data is found.</dd>
+<dd>Boolean set to true if result data is found.</dd>
 <dt>previousState</dt>
-<dd>%> @brief Struct to keep track of settings from previous plot type
-        %> selections to make transitioning back and forth between cluster
-        %> plotting and others easier to stomach.  Fields include:
-        %> - @c sortValues The value of the check_sortvalues widget
-        %> - @c normalizeValues The value of the check_normalizevalues widget
-        %> - @c plotType The tag of the current plot type 
-        %> - @c colorMap - colormap of figure;
-        %> These are initialized in the initWidgets() method.</dd>      
+<dd>Struct to keep track of settings from previous plot type
+selections to make transitioning back and forth between cluster
+plotting and others easier to stomach.  Fields include:
+- @c sortValues The value of the check_sortvalues widget
+- @c normalizeValues The value of the check_normalizevalues widget
+- @c plotType The tag of the current plot type 
+- @c colorMap - colormap of figure;
+These are initialized in the initWidgets() method.</dd>      
 <dt>centroidObj</dt>
 <dd>instance of PACentroid class</dd>
 <dt>centroidDistributionType</dt>
-<dd> %> @brief Centroid distribution mode, which is updated from the ui
-        %> contextmenu of the secondary axes.  Valid tags include
-        %> - @c weekday
-        %> - @c membership [default]</dd>
+<dd>Centroid distribution mode, which is updated from the ui
+contextmenu of the secondary axes.  Valid tags include
+- @c weekday
+- @c membership [default]</dd>
 <dt>globalProfile</dt>
 <dd>Struct with fields consisting of summary statistics for
 field names contained in the subject info table of the goals
@@ -99,13 +97,14 @@ database for the centroid of interest.
 @note Database must be developed and maintained externally
 to Padaco.
 </dd>
-<dt>profileTableData</dt>
-<dd>@brief Fx3xC matrix where N is the number of covariate fields
-        %> to be analyzed and C is the number of centroids.  '3' represents
-        %> the columns: n, mean, and standard error of the mean for the
-        %> subjects in centroid c with values found in covariate f.
-        allProfiles;
+<dt>allProfiles</dt>
+<dd>Fx3xC matrix where N is the number of covariate fields
+to be analyzed and C is the number of centroids.  '3' represents
+the columns: n, mean, and standard error of the mean for the
+subjects in centroid c with values found in covariate f.
 </dd>
+<dt>profileTableData</dt>
+<dd>'data' field of analysis figure's uitable.</dd>
 </dl>
 ## Public
 <dl>
