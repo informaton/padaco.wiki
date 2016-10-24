@@ -3,33 +3,37 @@
 ## Properties
 ### Constant
 <dl>
-<dt>NUM_PSD_BANDS</dt><dd>5</dd>
+    <dt>NUM_PSD_BANDS</dt>
+    <dd>5</dd>
 </dl>
 
 ### Public
 <dl>
-<dt>accelType</dt>
-<dd>Type of acceleration stored. Values include:
- *. **raw** This is not processed
- *. **count** This is preprocessed
- *. **all** - This is both **raw** and **count** accel fields.</dd>
+    <dt>accelType</dt>
+    <dd>Type of acceleration stored. Values include:
+     - **raw** This is not processed
+     - **count** This is preprocessed
+     - **all** - This is both **raw** and **count** accel fields.
+    </dd>
+</dl>
+<dl>
 <dt>accel</dt>
 <dd>Structure of count and raw accelerations structs (x,y,z). Fields are:
-* **raw** Structure of raw x,y,z accelerations.  Fields are:
- * x x-axis
- * y y-axis
- * z z-axis
-* **count** Structure of actigraph derived counts for x,y,z acceleration readings.  Fields are:
- * x x-axis
- * y y-axis
- * z z-axis
- * vecMag vectorMagnitude</dd>
+ * **raw** Structure of raw x,y,z accelerations.  Fields are:
+  * x x-axis
+  * y y-axis
+  * z z-axis
+ * **count** Structure of actigraph derived counts for x,y,z acceleration readings.  Fields are:
+  * x x-axis
+  * y y-axis
+  * z z-axis
+  * vecMag vectorMagnitude</dd>
 <dt>usage</dt>
 <dd>Structure of usage states determined from the following axes counts:
-- x x-axis
-- y y-axis
-- z z-axis
-- vecMag vectorMagnitude
+ - x x-axis
+ - y y-axis
+ - z z-axis
+ - vecMag vectorMagnitude
 </dd>
 </dl>
 <dl>
@@ -55,8 +59,6 @@
     - sitting
     - lying
     </dd>
-</dl>
-<dl>
 <dt>steps</dt>
 <dd>Steps - unknown?  Maybe pedometer type reading?    </dd>
 
@@ -99,10 +101,9 @@ loaded by the PAData class. </dd>
 <dt>studyID</dt>
 <dd>Identifier (string) for the file data that was loaded.
 @note See getStudyIDFromBasename()
-</dd></dl>
-
+</dd>
+</dl>
 ### Protected
-
 <dl>
 <dt>pathname</dt>
 <dd>Pathname of file containing accelerometer data.       </dd>
