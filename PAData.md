@@ -1,5 +1,4 @@
 # Power spectral density
-
 ## Properties
 ### Constant
 <dl>
@@ -10,37 +9,28 @@
 ### Public
 <dl>
     <dt>accelType</dt>
-    <dd>Type of acceleration stored. Values include:
-     - **raw** This is not processed
-     - **count** This is preprocessed
-     - **all** - This is both **raw** and **count** accel fields.
+    <dd>Type of acceleration stored can be
+    - raw This is not processed
+    - count This is preprocessed
+    - all - This is both @c raw and @c count accel fields.
     </dd>
-</dl>
-<dl>
-<dt>accel</dt>
-<dd>Structure of count and raw accelerations structs (x,y,z). Fields are:
- * **raw** Structure of raw x,y,z accelerations.  Fields are:
-  * x x-axis
-  * y y-axis
-  * z z-axis
- * **count** Structure of actigraph derived counts for x,y,z acceleration readings.  Fields are:
-  * x x-axis
-  * y y-axis
-  * z z-axis
-  * vecMag vectorMagnitude</dd>
-<dt>usage</dt>
-<dd>Structure of usage states determined from the following axes counts:
- - x x-axis
- - y y-axis
- - z z-axis
- - vecMag vectorMagnitude
-</dd>
+    <dt>accel</dt>
+    <dd>Structure of count and raw accelerations structs (x,y,z).  Fields are:
+    - raw Structure of raw x,y,z accelerations.  Fields are: x, y, z
+    - count Structure of actigraph derived counts for x,y,z acceleration readings.  Fields are: x, y, z, vecMag
+    </dd>
+    <dt>usage</dt>
+    <dd>Structure of usage states determined from the following axes counts:
+    - x x-axis
+    - y y-axis
+    - z z-axis
+    - vecMag vectorMagnitude</dd>
 </dl>
 <dl>
 <dt>psd</dt>
 <dd>Structure of power spectral densities for count and raw accelerations structs (x,y,z).  Fields are:
- - @c frames PSD of the data currently in the @c @b frames member variable.
- - @c count Structure of actigraph derived counts for x,y,z acceleration readings.  Fields are:
+ - frames PSD of the data currently in the @c @b frames member variable.
+ - count Structure of actigraph derived counts for x,y,z acceleration readings.  Fields are:
   - x x-axis
   - y y-axis
   - z z-axis
@@ -59,11 +49,11 @@
     - sitting
     - lying
     </dd>
-<dt>steps</dt>
-<dd>Steps - unknown?  Maybe pedometer type reading?    </dd>
+    <dt>steps</dt>
+    <dd>Steps - unknown?  Maybe pedometer type reading?    </dd>
 
-<dt>timeStamp</dt>
-<dd>Time of day (HH:MM:SS) of sample reading    </dd>
+    <dt>timeStamp</dt>
+    <dd>Time of day (HH:MM:SS) of sample reading    </dd>
 
 <dt>lux</dt>
 <dd>Luminance levels.    </dd>
@@ -103,6 +93,7 @@ loaded by the PAData class. </dd>
 @note See getStudyIDFromBasename()
 </dd>
 </dl>
+
 ### Protected
 <dl>
 <dt>pathname</dt>
