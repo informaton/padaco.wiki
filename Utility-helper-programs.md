@@ -9,18 +9,12 @@ Several utility programs, written in C, are included in the _src_ subfolder.  Th
     define NUM_COLUMNS_FAST 3
 
 ### Functions
-
-> void parseFileHeader(FILE * fid, csv_header_t *header)
-
-> float * parseRawCSVFile(const char * csvFilename, csv_header_t* fileHeader,bool loadFastOption)
-
-> void parseFileHeader(FILE * fid, csv_header_t *header)
-
-> float * parseRawCSVFile(const char * csvFilename, csv_header_t *, bool)
-
-> bool write2bin(FILE *fid, csv_header_t*, float * data)
-
-> bool writeRaw2Bin(char * rawCSVFilename, char * rawBinFilename)
+    void parseFileHeader(FILE * fid, csv_header_t *header)
+    float * parseRawCSVFile(const char * csvFilename, csv_header_t* fileHeader,bool loadFastOption)
+    void parseFileHeader(FILE * fid, csv_header_t *header)
+    float * parseRawCSVFile(const char * csvFilename, csv_header_t *, bool)
+    bool write2bin(FILE *fid, csv_header_t*, float * data)
+    bool writeRaw2Bin(char * rawCSVFilename, char * rawBinFilename)
 
 ### Types/Structs
 #### csv_header_t
