@@ -1,34 +1,48 @@
 Several utility programs, written in C, are included in the _src_ subfolder.  These files must be compiled before they can be run.  Compilation instructions are included in the comment section of the relevant .c files.
 
-## Include
-> **__rawtools.h__** defines
-> define HEADER_LINES 11 //number of lines to skip
-> define NUM_COLUMNS 9
-> define NUM_COLUMNS_FAST 3
-> void parseFileHeader(FILE * fid, csv_header_t *header)
-> float * parseRawCSVFile(const char * csvFilename, csv_header_t* fileHeader,bool loadFastOption)
-> typedef struct csv_header_t {
-> 	int samplerate;
-> 	time_t start;
-> 	time_t stop;
-> 	char firmware[10];
-> 	char serialID[20];
-> 	double duration_sec;    
-> } csv_header_t;
-> 
-> typedef struct bin_header_t{
->     uint8_t samplerate;
->     time_t startTime;
->     time_t stopTime;
-> 	char firmware[10];
-> 	char serialID[20];
-> 	unsigned duration_sec:32;
->     unsigned num_signals:8;
->     unsigned sz_per_signal:8;
->     unsigned sz_remaining:32;
-> } bin_header_t;
+## rawtools
 
-void parseFileHeader(FILE * fid, csv_header_t *header);
-float * parseRawCSVFile(const char * csvFilename, csv_header_t *, bool);
-bool write2bin(FILE *fid, csv_header_t*, float * data);
-bool writeRaw2Bin(char * rawCSVFilename, char * rawBinFilename);`
+### Defines
+
+> define HEADER_LINES 11 //number of lines to skip
+
+> define NUM_COLUMNS 9
+
+> define NUM_COLUMNS_FAST 3
+
+### Functions
+
+> void parseFileHeader(FILE * fid, csv_header_t *header)
+
+> float * parseRawCSVFile(const char * csvFilename, csv_header_t* fileHeader,bool loadFastOption)
+
+> void parseFileHeader(FILE * fid, csv_header_t *header)
+
+> float * parseRawCSVFile(const char * csvFilename, csv_header_t *, bool)
+
+> bool write2bin(FILE *fid, csv_header_t*, float * data)
+
+> bool writeRaw2Bin(char * rawCSVFilename, char * rawBinFilename)
+
+### Types/Structs
+
+    typedef struct csv_header_t {
+ 	int samplerate;
+ 	time_t start;
+ 	time_t stop;
+ 	char firmware[10];
+ 	char serialID[20];
+ 	double duration_sec;    
+ } csv_header_t;
+ 
+     typedef struct bin_header_t{
+     uint8_t samplerate;
+     time_t startTime;
+     time_t stopTime;
+ 	char firmware[10];
+ 	char serialID[20];
+ 	unsigned duration_sec:32;
+     unsigned num_signals:8;
+     unsigned sz_per_signal:8;
+     unsigned sz_remaining:32;
+ } bin_header_t;
