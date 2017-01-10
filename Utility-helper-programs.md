@@ -1,7 +1,9 @@
 Several utility programs, written in C, are included in the _src_ subfolder.  These files must be compiled before they can be run.  Compilation instructions are included in the comment section of the relevant .c files.
 
 # C files
-**loadrawcsv.c** - Mex C file for loading .csv files with raw acceleration values; internally calls mxParseRawCSVFile.  Includes rawtools.h.
+**rawcsv2rawbin.c** Utility program for converting .csv files with raw acceleration values to binary files that can be loaded much more efficiently, and thus quicker, than their .csv file formatted counterparts.
+
+**loadrawcsv.c** - Dual C/Mex C file for loading .csv files with raw acceleration values; internally calls mxParseRawCSVFile.  Includes rawtools.h.  The file must be edited, prior to compilation, so that only one main function exists.  Either comment out the "int main(){}" or "void mexFunction(...)" depending if you want it to run in MATLAB or outside of MATLAB (e.g. the command terminal).
 
 # H files
 ## loadraw 
