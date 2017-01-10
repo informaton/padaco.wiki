@@ -1,5 +1,7 @@
 Several utility programs, written in C, are included in the _src_ subfolder.  These files must be compiled before they can be run.  Compilation instructions are included in the comment section of the relevant .c files.
 
+# C files
+loadrawcsv.c - Mex C file for loading .csv files with raw acceleration values; internally calls mxParseRawCSVFile
 ## rawtools
 
 ### Defines
