@@ -2,11 +2,11 @@ Several utility programs, written in C, are included in the _src_ subfolder.  Th
 
 ## Include
 > **__rawtools.h__** defines
-> #define HEADER_LINES 11 //number of lines to skip`
-> #define NUM_COLUMNS 9`
-> #define NUM_COLUMNS_FAST 3`
-> void parseFileHeader(FILE * fid, csv_header_t *header)`
-> float * parseRawCSVFile(const char * csvFilename, csv_header_t* fileHeader,bool loadFastOption)`
+> define HEADER_LINES 11 //number of lines to skip
+> define NUM_COLUMNS 9
+> define NUM_COLUMNS_FAST 3
+> void parseFileHeader(FILE * fid, csv_header_t *header)
+> float * parseRawCSVFile(const char * csvFilename, csv_header_t* fileHeader,bool loadFastOption)
 > typedef struct csv_header_t {
 > 	int samplerate;
 > 	time_t start;
