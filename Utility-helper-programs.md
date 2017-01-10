@@ -23,6 +23,7 @@ Several utility programs, written in C, are included in the _src_ subfolder.  Th
 > bool writeRaw2Bin(char * rawCSVFilename, char * rawBinFilename)
 
 ### Types/Structs
+#### csv_header_t
     typedef struct csv_header_t {
         int samplerate;
         time_t start;
@@ -31,6 +32,7 @@ Several utility programs, written in C, are included in the _src_ subfolder.  Th
         char serialID[20];
         double duration_sec;    
      } csv_header_t;
+#### bin_header_t
      typedef struct bin_header_t{
         uint8_t samplerate;
         time_t startTime;
