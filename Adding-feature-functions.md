@@ -14,6 +14,32 @@ Let's add the [Median Absolute Deviation (MAD)](https://en.wikipedia.org/wiki/Me
 >           featureStruct.median = 'Median';
 >           ... 
 
+1. Edit PAData.extractFeature() and add the MAD function.
+  1. Update the comment section, directly above extractFeature function prototype, with the new feature function like this:
+
+>        ...
+>        %> - c mean
+>        %> - c mad        
+>        %> - c median
+>        ...
+>        %> - c psd
+>        % ======================================================================
+>        function obj = extractFeature(obj,signalTagLine,method)
+
+  1. Add the MAD feature function to the `switch` statement's `'all'` case and also as a new `'mad'` case.   Update the comment section, directly above extractFeature function prototype, with the new feature function like this:
+
+>            switch(lower(method))
+>                case 'none'                    
+>                case 'all'
+>                    obj.features.rms = sqrt(mean(data.^2))';
+>                    obj.features.median = median(data)';
+>                    obj.features.mean = mean(data)';
+>                    obj.features.sum = sum(data)';
+>                    ...
+>                case 'mad'
+>                    obj.features.mad = mad(data)';
+>                 ...
+
 *Currently there is no way to add new feature functions to the standalone, compiled executable.  
 
 **Note The notation PAData.getFeatureDescriptionStruct() represents the convention <Class name>.<member function>.  In practice, the PAData.m file will need to be opened, and the getFeatureDescriptionStruct function located in order to make the mentioned changes.  
