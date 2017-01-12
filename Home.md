@@ -1,3 +1,5 @@
+[[Adding feature functions]]
+
 [[Updating the GUI]]
 
 [[Batch processing]]
