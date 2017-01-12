@@ -7,7 +7,6 @@ Let's add the [Median Absolute Deviation (MAD)](https://en.wikipedia.org/wiki/Me
 
 1. Edit PAData.getFeatureDescriptionStruct()** and add
 `featureStruct.mad = 'Median Absolute Deviation';` between the mean and median struct entries.  The modified code will like like this:
-
 >      function [featureStruct, varargout] = getFeatureDescriptionStruct()
 >           featureStruct.mean = 'Mean';
 >           featureStruct.mad = 'Median Absolute Deviation';
@@ -15,8 +14,8 @@ Let's add the [Median Absolute Deviation (MAD)](https://en.wikipedia.org/wiki/Me
 >           ... 
 
 1. Edit PAData.extractFeature() and add the MAD function.
-  1. Update the comment section, directly above extractFeature function prototype, with the new feature function like this:
 
+  1. Update the comment section, directly above extractFeature function prototype, with the new feature function like this:
 >        ...
 >        %> - c mean
 >        %> - c mad        
@@ -27,7 +26,6 @@ Let's add the [Median Absolute Deviation (MAD)](https://en.wikipedia.org/wiki/Me
 >        function obj = extractFeature(obj,signalTagLine,method)
 
   1. Add the MAD feature function to the `switch` statement's `'all'` case and also as a new `'mad'` case.   Update the comment section, directly above extractFeature function prototype, with the new feature function like this:
-
 >            switch(lower(method))
 >                case 'none'                    
 >                case 'all'
