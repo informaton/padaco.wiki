@@ -7,11 +7,12 @@ Let's add the [Median Absolute Deviation (MAD)](https://en.wikipedia.org/wiki/Me
 
 1. Edit PAData.getFeatureDescriptionStruct()** and add
 `featureStruct.mad = 'Median Absolute Deviation';` between the mean and median struct entries.  The modified code will like like this:
-` function [featureStruct, varargout] = getFeatureDescriptionStruct()
-`            featureStruct.mean = 'Mean';
-`            featureStruct.mad = 'Median Absolute Deviation';
-`            featureStruct.median = 'Median';
-` ... `
+
+>      function [featureStruct, varargout] = getFeatureDescriptionStruct()
+>           featureStruct.mean = 'Mean';
+>           featureStruct.mad = 'Median Absolute Deviation';
+>           featureStruct.median = 'Median';
+>           ... 
 
 *Currently there is no way to add new feature functions to the standalone, compiled executable.  
 
