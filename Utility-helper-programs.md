@@ -11,6 +11,15 @@ gcc rawcsv2rawbin.c rawtools.c -o rawcsv2rawbin
 
 ### Usage
 
+* ./rawcsv2rawbin <rawfilename.csv> <rawfilename.bin>
+* ./rawcsv2rawbin <pathname containing raw .csv files> <pathname to place raw .bin files>
+
+
+### Example 1
+.
+
+
+## loadrawcsv
 
 **loadrawcsv.c** - Dual C/Mex C file for loading .csv files with raw acceleration values; internally calls mxParseRawCSVFile.  Includes rawtools.h.  The file must be edited, prior to compilation, so that only one main function exists.  Either comment out the "int main(){}" or "void mexFunction(...)" depending if you want it to run in MATLAB or outside of MATLAB (e.g. the command terminal).
 
