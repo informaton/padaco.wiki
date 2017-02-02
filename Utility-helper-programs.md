@@ -3,11 +3,12 @@ Several utility programs, written in C, are included in the _src_ subfolder.  Th
 # C files
 ## rawcsv2rawbin
 
-### Description Utility program for converting .csv files with raw acceleration values to binary files that can be loaded much more efficiently, and thus quicker, than their .csv file formatted counterparts.
+### Description 
+Utility program for converting .csv files with raw acceleration values to binary files that can be loaded much more efficiently, and thus quicker, than their .csv file formatted counterparts.
 
 ### Build instructions
 
-gcc rawcsv2rawbin.c rawtools.c -o rawcsv2rawbin
+gcc rawcsv2rawbin.c in_system.c rawtools.c tictoc.c -o rawcsv2rawbin
 
 ### Usage
 
