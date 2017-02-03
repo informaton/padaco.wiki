@@ -15,9 +15,24 @@ gcc rawcsv2rawbin.c in_system.c rawtools.c tictoc.c -o rawcsv2rawbin
 * ./rawcsv2rawbin <rawfilename.csv> <rawfilename.bin>
 * ./rawcsv2rawbin <pathname containing raw .csv files> <pathname to place raw .bin files>
 
-
 ### Example 1
-.
+
+ * ./rawcsv2rawbin /Volumes/SeaG\ 1TB/test_raw/test1.csv /Volumes/SeaG\ 1TB/test_bin/test1.bin
+
+This transforms the file _test1.csv_ in the 'test_raw/' folder to the binary file _test1.bin_ which is stored in the  'test_bin/' folder.  
+
+
+### Example 2
+
+ * ./rawcsv2rawbin /Volumes/SeaG\ 1TB/test_raw/ /Volumes/SeaG\ 1TB/test_bin/
+
+This transforms all files in the 'test_raw/' folder to binary (.bin) files and places them in the 'test_bin/' folder.  A log file of the output is written to the file "raw2bin.log" in the current (./) directory which, in this case, is the same directory that rawcsv2rawbin is being called from.
+
+### Example 3
+
+ * ./rawcsv2rawbin /Volumes/SeaG\ 1TB/test_raw/ /Volumes/SeaG\ 1TB/test_bin/ > raw2bin.log 
+
+The same transformation of Example 2 occurs here, but the console output is now written to a text file (_raw2bin.log_) in the current (./) directory which, in this case, is the same directory that rawcsv2rawbin is being called from.
 
 
 ## loadrawcsv
