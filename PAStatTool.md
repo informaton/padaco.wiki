@@ -121,11 +121,19 @@ subjects in centroid c with values found in covariate f.
 
 <dl>
 <dt>plotCentroids(this,centroidAndPlotSettings)</dt>
-<dd>Displays most recent centroid data according to gui setttings.
-* this Instance of PAStatTool
-* centroidAndPlotSettings Structure of GUI parameters for configuration and 
+<dd>Displays most recent centroid data according to gui setttings.</dd>
+* _this_ Instance of PAStatTool
+* _centroidAndPlotSettings_ Structure of GUI parameters for configuration and 
 display of centroid data.
+
+<dt>calcFeatureStruct(this)</dt>
+<dd>Loads feature struct from disk using results feature directory.
+* _this_ Instance of PAStatTool
+* _Returns:_ True if features are loaded from file.  False if they are not.
+
 </dd>
+        
 </dl>
+
 ## Private
 ## Static
