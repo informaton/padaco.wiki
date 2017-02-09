@@ -129,9 +129,11 @@ display of centroid data.
 
 <dl>
 <dt>calcFeatureStruct(this)</dt>
-<dd>Loads feature struct from disk using results feature directory according to GUI settings which are parsed from call to _getPlotSettings()_. The _calcFeatureStruct_ function checks for file with count data first, and raw data second if a count file is not found.  Thus count data will be loaded instead of raw data in the event that files of both type exist in the path specified for loading as determined by the user when clicking on the file menu-bar's path open option.  Usage states are calculated for count data only.  Usage states include non-wear, wear, sleep, low and high active states.</dd></dl>
+<dd>Loads feature struct from disk using results feature directory according to GUI settings which are parsed from call to _getPlotSettings()_. The _calcFeatureStruct_ function checks for file with count data first, and raw data second if a count file is not found.  Thus count data will be loaded instead of raw data in the event that files of both type exist in the path specified for loading as determined by the user when clicking on the file menu-bar's path open option.  Usage states are calculated for count data only.  Usage states include non-wear, wear, sleep, low and high active states.</dd>
+</dl>
 * _this_ Instance of PAStatTool
 * _Returns_: True if features are loaded from file.  False if they are not.        
+
 
 ## Private
 ## Static
