@@ -50,10 +50,12 @@ k-means, determines the distribution of centroids by load shape frequency, and s
 - **`loadShapes`** NxM array of N profiles of length M (M is the centroid dimensionality)
 - **`loadShapeIDs`**
 - **`uniqueLoadShapeIDs`**
-- **`loadShapeDayOfWeek`** - Nx1 vector with values in [0,6] representing [Sunday, Monday, Tuesday ..., Saturday]
+- **`loadShapeDayOfWeek`** - Nx1 vector with values in [0,6] representing [Sunday, Monday, Tuesday ..., Saturday].  The nth-row index corresponds to the nth profile.
 - **`daysOfInterest`** - 7x1 boolean vector representing if the correspondning day of week is of interest.  [1] => Sunday, [2]=> Monday, ... , [7]=> Saturday
 - **`loadshapeIndex2centroidIndexMap`** - Nx1 vector of centroid index for loadShape profile associated with its row.
-- **`centroidShapes`** - CxM array of C centroids of size M.
+- **`centroidShapes`** - CxM array of C centroids of size M. Not ordered from 1 to C based on popularity.  To get
+popularity index from highest popularity (1) to lowest (C) use: _coi_index = this.coiSortOrder2Index(sortOrder);_ 
+which converts to match the index the centroid load shape corresponds to.
 - **`histogram`** Sorted distribution of centroid shapes by frequency of children load shape members.  Cx1 vector - where is C is the number of centroids.
 - **`sortIndices`** - Nx1 vector that maps the constructor's input load shapes matrix
  to the sorted  @c loadShapes matrix.
