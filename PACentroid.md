@@ -1,5 +1,50 @@
-# properties
-## Constant
+# Methods
+
+## Constructor
+    PACentroid(loadShapes,settings,axesOrLineH,textHandle,loadShapeIDs,loadShapeDayOfWeek, delayedStart) 
+
+## Public
+- **`failedState = failedToConverge()`**
+- **`distribution = getHistogram()`**
+- **`n = getNumCentroids()`**
+- **`n = getNumLoadShapes()`**
+- **`init()`** Initializes (sets to empty) member variables. 
+
+daysOfInterest = getDaysOfInterest()
+performance = getClusteringPerformance
+    [memberLoadShapes, memberLoadShapeDayOfWeek, memberCentroidInd, memberCentroidShapes] = getMemberShapesForID(this, memberID)
+Returns all member shapes and associated day of week for the corresponding memberID
+    coi = getCentroidOfInterest(this, sortOrder)   
+Returns a descriptive struct for the centroid of interest (coi) which is determined by the member variable coiSortOrder.
+- **`loadShapeIDs = getLoadShapeIDs()`** Returns the loadshape IDs.  These are the identifiers number of centroids that are currently of interest, based on the number of positive indices flagged in coiToggleOrder.
+
+- **`uniqueLoadShapeIDs = getUniqueLoadShapeIDs(this)
+
+
+- **`uniqueCount = getUniqueLoadShapeIDsCount()`**
+- **`numCOIs = getCentroidsOfInterestCount()`**
+- **`cois = getCentroidsOfInterest()`**
+- **`calculateCentroids(inputLoadShapes, inputSettings)`** Clusters input load shapes by centroid using adaptive
+k-means, determines the distribution of centroids by load shape frequency, and stores the sorted centroids, load shapes, and distribution, and sorted indices vector as member variables.  See reset() method for a list of instance variables set (or reset on failure) from this method.
+- **`covariateStruct = getCovariateStruct(optionalCOISortOder)`** Returns struct useful for logisitic or linear regression modeling.
+
+## Protected
+    function [idx, centroids, performanceIndex, performanceProgression] = adaptiveKmedoids(this,loadShapes,settings,performanceAxesH,textStatusH)
+        function [idx, centroids, performanceIndex, performanceProgression] = adaptiveKmeans(this,loadShapes,settings,performanceAxesH,textStatusH)
+
+## Static
+        function settings = getDefaultParameters()
+        function calinskiIndex = getCalinskiHarabaszIndex(loadShapeMap,centroids,sumD)
+        function h=plot(performanceAxesH,X,Y)
+        function plotOptions = getPlotOptions()
+
+## Static (private)
+        function [sortedCounts, sortedIndices] = calculateAndSortDistribution(loadShapeMap)
+
+- **``**
+
+# Properties
+## constant
         WEEKDAY_ORDER = 0:6;  % for Sunday through Saturday
 ## private
 -  **`settings`** Struct with cluster calculation settings.  Fields include:
