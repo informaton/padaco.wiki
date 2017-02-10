@@ -16,8 +16,6 @@
 - **`loadShapeIDs = getLoadShapeIDs()`** Returns the loadshape IDs.  These are the identifiers number of centroids that are currently of interest, based on the number of positive indices flagged in coiToggleOrder.
 
 - **`uniqueLoadShapeIDs = getUniqueLoadShapeIDs()`**
-
-
 - **`uniqueCount = getUniqueLoadShapeIDsCount()`**
 - **`numCOIs = getCentroidsOfInterestCount()`**
 - **`cois = getCentroidsOfInterest()`**
@@ -27,7 +25,8 @@ k-means, determines the distribution of centroids by load shape frequency, and s
 
 ## Protected
     function [idx, centroids, performanceIndex, performanceProgression] = adaptiveKmedoids(this,loadShapes,settings,performanceAxesH,textStatusH)
-        function [idx, centroids, performanceIndex, performanceProgression] = adaptiveKmeans(this,loadShapes,settings,performanceAxesH,textStatusH)
+
+    function [idx, centroids, performanceIndex, performanceProgression] = adaptiveKmeans(this,loadShapes,settings,performanceAxesH,textStatusH)
 
 ## Static
         function settings = getDefaultParameters()
