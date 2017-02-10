@@ -9,13 +9,10 @@
 - **`n = getNumCentroids()`**
 - **`n = getNumLoadShapes()`**
 - **`init()`** Initializes (sets to empty) member variables. 
-
-daysOfInterest = getDaysOfInterest()
-performance = getClusteringPerformance
-    [memberLoadShapes, memberLoadShapeDayOfWeek, memberCentroidInd, memberCentroidShapes] = getMemberShapesForID(this, memberID)
-Returns all member shapes and associated day of week for the corresponding memberID
-    coi = getCentroidOfInterest(this, sortOrder)   
-Returns a descriptive struct for the centroid of interest (coi) which is determined by the member variable coiSortOrder.
+- **`daysOfInterest = getDaysOfInterest()`**
+- **`performance = getClusteringPerformance()`**
+- **`[memberLoadShapes, memberLoadShapeDayOfWeek, memberCentroidInd, memberCentroidShapes] = getMemberShapesForID(memberID)`** Returns all member shapes and associated day of week for the corresponding memberID
+- **`coi = getCentroidOfInterest(sortOrder)`** Returns a descriptive struct for the centroid of interest (coi) which is determined by the member variable coiSortOrder.
 - **`loadShapeIDs = getLoadShapeIDs()`** Returns the loadshape IDs.  These are the identifiers number of centroids that are currently of interest, based on the number of positive indices flagged in coiToggleOrder.
 
 - **`uniqueLoadShapeIDs = getUniqueLoadShapeIDs()`**
