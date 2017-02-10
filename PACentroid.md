@@ -26,62 +26,42 @@
  - (Cx1 vector - where is C is the number centroids)
 
 - sortIndices;      
-        %> Nx1 vector that maps the constructor's input load shapes matrix
-        %> to the sorted  @c loadShapes matrix.
-- centroidSortMap;
-        %> Cx1 vector that maps load shapes' original cluster indices to
-        %> the equivalent cluster index after clusters have been sorted
-        %> by their load shape count.  Equivalent to coiIndex2SortOrder
-
-        coiIndex2SortOrder;
-        %> Alias for centroidSortMap
-        
-        
-        coiSortOrder2Index;
+ - Nx1 vector that maps the constructor's input load shapes matrix
+ to the sorted  @c loadShapes matrix.
+- centroidSortMap
+ - Cx1 vector that maps load shapes' original cluster indices to
+the equivalent cluster index after clusters have been sorted
+by their load shape count.  Equivalent to coiIndex2SortOrder
+- coiIndex2SortOrder
+ - alias for centroidSortMap 
+- coiSortOrder2Index
  - map for going from sort order to coi index.
-        
-        
-        coiSortOrder;  
- - The sort order index for the centroid of interest (coi) 
- - identified for analysis.  It is 
- - initialized to the most frequent centroid upon successful
- - class construction or subsequent, successful call of
- - calculateCentroids.  (i.e. A value of 1 refers to the centroid with fewest members,
- - while a value of C refers to the centroid with the most members (as seen in histogram)
+- coiSortOrder
+ - The sort order index for the centroid of interest (coi) identified for analysis.  It is initialized to the most frequent centroid upon successful class construction or subsequent, successful call of calculateCentroids.  (i.e. A value of 1 refers to the centroid with fewest members, while a value of C refers to the centroid with the most members (as seen in histogram)
 
-        
-        %> logical sort order index for the centroids of interest (cois)
-        %> identified for analysis and possible comparison.  It is 
-        %> initialized to the coiSortOrder's index being true, and the
-        %> remaining indices being false.
-        coiToggleOrder;
+- coiToggleOrder        
+ - logical sort order index for the centroids of interest (cois)
+identified for analysis and possible comparison.  It is 
+initialized to the coiSortOrder's index being true, and the
+remaining indices being false.
 
-        %> A line handle for updating clustering performace.  Default is
-        %> -1, which means that clustering performance is not displayed.
-        %> This value is initialized in the constructor based on input
-        %> arguments.
-        performanceLineHandle;
+- performanceLineHandle
+ - A line handle for updating clustering performace.  Default is -1, which means that clustering performance is not displayed. This value is initialized in the constructor based on input arguments.
         
-        %> Similar to performance line, but is an axes handle.
-        performanceAxesHandle;
-        
-        %> Text handle to send status updates to via set(textHandle,'string',statusString) type calls.
-        statusTextHandle;
-        
-        %> Measure of performance.  Currently, this is the Calinski index.
-        performanceMeasure;
-        
-        %> struct with X, Y data, and last statusStr calculated during
-        %> adaptive k means.
-        performanceProgression;
-    end
+- performanceAxesHandle
+ - Similar to performance line, but is an axes handle.
+
+- statusTextHandle
+ - Text handle to send status updates to via set(textHandle,'string',statusString) type calls.
+- performanceMeasure
+ - Measure of performance.  Currently, this is the Calinski index.
+- performanceProgression
+ - struct with X, Y data, and last statusStr calculated during adaptive k means.
     
-    properties(Access=protected)
-        %> @brief Numeric value indicating current state: values include
-        %> - 0 Ready
-        %> - -1 Failed to converge
-        %> - 1 Calculating
-        %> - -2 User cancelled
-        %> - 2 Converged successfully
-        calculationState;  
-    end
+## protected
+- calculationState: Numeric value indicating current state.  Values include:
+ - 0 Ready
+ - -1 Failed to converge
+ - 1 Calculating
+ - -2 User cancelled
+ - 2 Converged successfully
