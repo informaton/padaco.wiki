@@ -14,7 +14,7 @@
 
 # Classes 
 * [[PABatchTool]]
-* [[PACentroid]]  Tools for clustering results data produced via Padaco's batch processing.
+* [[PACentroid]]  Tools for clustering feature sets produced from batch processing.
 * [[PAController]]
 * [[PAData]]
 * [[PAFitBit]] Incomplete
