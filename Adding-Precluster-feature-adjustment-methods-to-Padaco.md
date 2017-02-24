@@ -9,10 +9,10 @@ In this example, we are going to add a method that calculates the maximum value 
   2. Add a description for it, to be displayed in the dropdown menu of Padaco, to the end of the baseSettings.preclusterReductionDescriptions cell like so: `baseSettings.preclusterReductionDescriptions = {'None','Sort (high->low)','Sum','Mean','Median','Maximum'};`
 3. Edit the _**featureSetAdjustment**(featureSet, reductionMethod)_ method 
   1. Add a case argument for reductionMethod being 'max'
-  2. Add the code to calculate the maximum value of the featureSet
+  2. Add the code to calculate the maximum value of the featureSet, which is an NxM matrix of N feature vectors of length M, where M is the number of samples for the current segment of each feature vector.  Thus, the max value needs to operate along the columns to produce an Nx1 row vector for the current feature vector segments.
   3. The code will look like this:
 
             case 'max'
-                featureSet = max(featureSet,2);
+                featureSet = max(featureSet,[],2);
 
 
