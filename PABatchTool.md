@@ -2,11 +2,10 @@
 
 # API
 
-[pStruct = getDefaultParameters](#pstruct-\-getdefaultparameters())
-
 ## Methods
 
 * [getDefaultParameters()](#pstruct-\-getdefaultparameters)
+* [startBatchProcessCallback()](#startBatchProcessCallback)
 
 * ### pStruct = getDefaultParameters()
 
