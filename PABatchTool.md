@@ -2,11 +2,13 @@
 
 # API
 
+[pStruct = getDefaultParameters](#pstruct-\-getdefaultparameters())
+
 ## Methods
 
 * [getDefaultParameters()](#pstruct-\-getdefaultparameters)
 
-* ### pStruct = getDefaultParameters
+* ### pStruct = getDefaultParameters()
 
   * **Description**
 
