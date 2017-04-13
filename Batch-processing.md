@@ -1,3 +1,6 @@
+* [GUI](#gui)
+* [API](#source-code)
+
 # GUI
 1. Select **Batch Process** from the menubar
 
