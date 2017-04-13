@@ -1,6 +1,7 @@
 # Application flow
 
-1. 
+[[https://github.com/informaton/padaco/blob/master/help/batchprocess_screen.png]]
+
 1. 
 1. 
 
