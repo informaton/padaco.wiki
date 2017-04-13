@@ -5,7 +5,7 @@
 ## Methods
 
 * [getDefaultParameters()](#pstruct-\-getdefaultparameters)
-* [startBatchProcessCallback()](#startBatchProcessCallback)
+* [startBatchProcessCallback()](#startbatchprocesscallback)
 
 * ### pStruct = getDefaultParameters()
 
