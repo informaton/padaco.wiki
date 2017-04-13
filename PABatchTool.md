@@ -2,8 +2,10 @@
 
 [[https://github.com/informaton/padaco/blob/master/help/batchprocess_screen.png]]
 
-1. 
-1. 
+1. Input Directory
+1. Output Directory
+1. Link directories
+1. [Start](#startbatchprocesscallback)
 
 # API
 
