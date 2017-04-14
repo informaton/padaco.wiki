@@ -51,6 +51,6 @@ To extract only a single feature pass the name of the feature function to use as
 
 To retrieve these values as a struct
 
-To examine the calculated feature vectors as a structure, call the _getAllStruct_ member function.  Here the output is assigned to the variable `dataStruct`:
+To examine the calculated feature vectors as a structure, call the _getAllStruct_ member function with the argument 'features'.  Here the output is assigned to the variable `dataStruct`:
 
-`dataStruct = dataObj.getAllStruct();`
+`dataStruct = dataObj.getAllStruct('features');`
