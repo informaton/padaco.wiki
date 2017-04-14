@@ -10,30 +10,30 @@ Here is an what it looks like when instantiating the object from MATLAB's comman
 
        dataObj = 
 
-        PAData with properties:
+         PAData with properties:
 
-       NUM_PSD_BANDS: 5
-           accelType: 'count'
-               accel: [1x1 struct]
-               usage: [1x1 struct]
-                 psd: []
-        inclinometer: [1x1 struct]
-               steps: [646813x1 double]
-           timeStamp: []
-                 lux: [646813x1 double]
-           startTime: '00:00:00'
-           startDate: '6/7/2013'
-            stopTime: '11:40:13'
-            stopDate: '6/14/2013'
-         durationSec: 646813
-         dateTimeNum: [646813x1 double]
-       startDatenums: []
-        stopDatenums: []
-        lineproperty: []
-               label: [1x1 struct]
-               color: [1x1 struct]
-              offset: [1x1 struct]
-               scale: [1x1 struct]
-             visible: [1x1 struct]
-              yDelta: 50
-             studyID: '710662'
+           NUM_PSD_BANDS: 5
+               accelType: 'count'
+                   accel: [1x1 struct]
+                   usage: [1x1 struct]
+                     psd: []
+            inclinometer: [1x1 struct]
+                   steps: [646813x1 double]
+               timeStamp: []
+                     lux: [646813x1 double]
+               startTime: '00:00:00'
+               startDate: '6/7/2013'
+                stopTime: '11:40:13'
+                stopDate: '6/14/2013'
+             durationSec: 646813
+             dateTimeNum: [646813x1 double]
+           startDatenums: []
+            stopDatenums: []
+            lineproperty: []
+                   label: [1x1 struct]
+                   color: [1x1 struct]
+                  offset: [1x1 struct]
+                   scale: [1x1 struct]
+                 visible: [1x1 struct]
+                  yDelta: 50
+                 studyID: '710662'
