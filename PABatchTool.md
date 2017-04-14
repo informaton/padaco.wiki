@@ -2,8 +2,8 @@
 
 [[https://github.com/informaton/padaco/blob/master/help/batchprocess_screen.png]]
 
-1. [Input Directory](#getSourceDirectoryCallback)
-1. [Output Directory](#getOutputDirectoryCallback)
+1. [Input Directory](#getsourcedirectorycallback)
+1. [Output Directory](#getoutputdirectorycallback)
 1. Link directories
 1. [Start](#startbatchprocesscallback)
 
@@ -13,9 +13,9 @@
 
 * [getDefaultParameters()](#pstruct-\-getdefaultparameters)
 * [startBatchProcessCallback()](#startbatchprocesscallback)
-* [showPathContextmenuCallback()](#showPathContextmenuCallback)
-* [getSourceDirectoryCallback()](#getSourceDirectoryCallback)
-* [getOutputDirectoryCallback()](#getOutputDirectoryCallback)
+* [showPathContextmenuCallback()](#showpathcontextmenucallback)
+* [getSourceDirectoryCallback()](#getsourcedirectorycallback)
+* [getOutputDirectoryCallback()](#getoutputdirectorycallback)
 
 * ### pStruct = getDefaultParameters()
 
