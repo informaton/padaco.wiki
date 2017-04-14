@@ -22,10 +22,6 @@
    
         [[https://github.com/informaton/padaco/blob/master/help/batchprocess_daysAllowedPerSubject.png]]
 
-1. Place the mouse cursor over the _Last log file_ text to see its contents as a tooltip
-
-    [[https://github.com/informaton/padaco/blob/master/help/batchprocess_tooltipLog.png]]
-
 1. Click **Start** when ready
 
   * A waitbar appears showing the batch process progress.
@@ -35,6 +31,10 @@
   * Press **Cancel** to stop the batch process prematurely.  
 
     [[https://github.com/informaton/padaco/blob/master/help/batchprocess_cancel.png]]
+
+1. Place the mouse cursor over the _Last log file_ text to see its contents as a tooltip
+
+    [[https://github.com/informaton/padaco/blob/master/help/batchprocess_tooltipLog.png]]
 
 # Source code
 
