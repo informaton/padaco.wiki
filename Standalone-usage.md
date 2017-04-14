@@ -1,4 +1,4 @@
-## Load a an accelerometer file
+## Load an accelerometer file
 
 Padaco uses the PAData class for analyzing accelerometry data.  To analyze an ActiLife generated comma separated values file named _710662t00c11secDataTable.csv_ from MATLAB, you would create a PAData object like this:
 
@@ -41,17 +41,40 @@ Here is an what it looks like when instantiating the object from MATLAB's comman
 
 ## Calculating feature vectors
 
-To extract all feature values for each axis, use the _extractFeature_ member function like so:
+### Frame duration
+
+Set the frame duration you want to use for evaluating feature values.  To set the frame duration in terms of minutes, use the member function _setFrameDurationMinutes()_.  The default is 15 minutes.  To change it to something else, for example 30 minutes, you would write:
+
+` dataObj.setFrameDurationMinutes(30);`
+
+The member function _setFrameDurationHours()_ can be used to set the frame duration in terms of hours instead of minutes.  For example to set the frame duration to half of an hour, you would write:
+
+` dataObj.setFrameDurationHours(0.5);`
+
+These two example calls produce the same frame duration.
+
+### One step feature extraction
+
+`[alignedFeatureVecs, alignedStartDateVecs] = dataObj.getAlignedFeatureVecs();`
+
+### Step-by-step feature extraction
+
+To extract all feature values for vector magnitude axis, use the _extractFeature_ member function like so:
 
 `dataObj.extractFeature();`
 
 To extract all feature values for a specific axis, give the axis name as the first argument.  For example, to specify the x-axis only:
 
-`dataObj.extractFeature('x');`
+`dataObj.extractFeature('accel.count.x');`
 
-To extract only a single feature pass the name of the feature function to use as the second argument.  For example, type this to calculate mean values only for all axis:
+To extract only a single feature pass the name of the feature function to use as the second argument.  For example, type this to calculate mean values only for the x-axis:
 
-`dataObj.extractFeature('all','mean');`
+`dataObj.extractFeature('accel.count.x','mean');`
+
+Either of the following calls will calculate the mean values for vector magnitude count values
+
+   * `dataObj.extractFeature([],'mean');`
+   * `dataObj.extractFeature('accel.count.vecMag','mean');`
 
 To retrieve these values as a struct
 
