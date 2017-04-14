@@ -28,6 +28,26 @@
 * [toggleOutputToInputPathLinkageCallbackFcn()](#toggleoutputtoinputpathlinkagecallbackfcn)
 * [getDefaultParameters()](#pstruct-\-getdefaultparameters)
 
+### startBatchProcessCallback()
+
+* **Description**: Starts the batch process. 
+* **Setup**
+    * **BatchToolStarting** event notification sent with includes current settings.
+    * **isRunning** field set to _true_.
+    * Creates waitbar to display progress and provide option to cancel.
+    * Opens and prepare a log file by calling **_prepLogFile_** with current settings.
+    * Create output folder structure and output file headers.
+* **Processing**
+  * Process all input files found.
+* **Closing**
+  * Update and close log file.
+  * Present any skipped or failed files to the user as a selectable list to copy to the clipboard.
+
+* ### showPathContextmenuCallback()
+* ### getSourceDirectoryCallback()
+* ### getOutputDirectoryCallback()
+* ### toggleOutputToInputPathLinkageCallbackFcn()
+ 
 * ### pStruct = getDefaultParameters()
 
   * **Description**
@@ -42,21 +62,3 @@
     - logFilename
     - isOutputPathLinked
     - signalTagLine
-
-* ### startBatchProcessCallback()
-
-  * Starts the batch process.
-  * Sends **BatchToolStarting** event notification which includes current settings.
-  * Sets **isRunning** field to _true_.
-  * Creates waitbar to display progress and provide option to cancel.
-  * Opens and prepare a log file by calling **_prepLogFile_** with current settings.
-  * Create output folder structure and output file headers.
-  * Process all input files found.
-  * Update and close log file.
-  * Present any skipped or failed files to the user as a selectable list to copy to the clipboard.
-
-* ### showPathContextmenuCallback()
-* ### getSourceDirectoryCallback()
-* ### getOutputDirectoryCallback()
-* ### toggleOutputToInputPathLinkageCallbackFcn()
- 
