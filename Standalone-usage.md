@@ -54,3 +54,25 @@ To retrieve these values as a struct
 To examine the calculated feature vectors as a structure, call the _getAllStruct_ member function with the argument 'features'.  Here the output is assigned to the variable `dataStruct`:
 
 `dataStruct = dataObj.getAllStruct('features');`
+
+Calling this function from the MATLAB command line without the suppressing semi-colon produces the following results:
+
+>dataStruct=dataObj.getAllStruct('features')
+>
+>dataStruct = 
+>
+>           rms: [718x1 double]
+>          mean: [718x1 double]
+>        meanad: [718x1 double]
+>      medianad: [718x1 double]
+>        median: [718x1 double]
+>           sum: [718x1 double]
+>           var: [718x1 double]
+>           std: [718x1 double]
+>          mode: [718x1 double]
+>    usagestate: [718x1 double]
+>    psd_band_1: [718x1 double]
+>    psd_band_2: [718x1 double]
+>    psd_band_3: [718x1 double]
+>    psd_band_4: [718x1 double]
+>    psd_band_5: [718x1 double]
