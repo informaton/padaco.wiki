@@ -1,4 +1,12 @@
-# Power spectral density
+* [Methods](#methods)
+* [Properties](#properties)
+
+## Methods
+
+#### getAlignedFeatureVecs
+
+    [alignedFeatureVecs, alignedStartDateVecs] = getAlignedFeatureVecs(obj,featureFcn,signalTagLine,elapsedStartHour, intervalDurationHours)
+
 ## Properties
 ### Constant
 <dl>
