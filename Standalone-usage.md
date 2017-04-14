@@ -1,5 +1,6 @@
-Padaco uses the PAData class for analyzing accelerometry data.  To analyze an ActiLife generated comma separated values file named _710662t00c11secDataTable.csv_ from MATLAB, you would create a PAData object like this:
+## Load a an accelerometer file
 
+Padaco uses the PAData class for analyzing accelerometry data.  To analyze an ActiLife generated comma separated values file named _710662t00c11secDataTable.csv_ from MATLAB, you would create a PAData object like this:
 
 `dataObj = PAData('710662t00c11secDataTable.csv');`
 
@@ -37,3 +38,19 @@ Here is an what it looks like when instantiating the object from MATLAB's comman
                  visible: [1x1 struct]
                   yDelta: 50
                  studyID: '710662'
+
+## Calculating feature vectors
+
+To extract all feature values use the _extractFeature_ member function like so:
+
+`dataObj.extractFeature();`
+
+To extract only a single feature pass the name of the feature function to use as the second argument.  For example, type this to calculate mean values only:
+
+`dataObj.extractFeature([],'mean');`
+
+To retrieve these values as a struct
+
+To examine the calculated feature vectors as a structure, call the _getAllStruct_ member function.  Here the output is assigned to the variable `dataStruct`:
+
+`dataStruct = dataObj.getAllStruct();`
