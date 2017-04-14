@@ -2,8 +2,8 @@
 
 [[https://github.com/informaton/padaco/blob/master/help/batchprocess_screen.png]]
 
-1. Input Directory
-1. Output Directory
+1. [Input Directory](#getSourceDirectoryCallback)
+1. [Output Directory](#getOutputDirectoryCallback)
 1. Link directories
 1. [Start](#startbatchprocesscallback)
 
@@ -13,6 +13,9 @@
 
 * [getDefaultParameters()](#pstruct-\-getdefaultparameters)
 * [startBatchProcessCallback()](#startbatchprocesscallback)
+* [showPathContextmenuCallback()](#showPathContextmenuCallback)
+* [getSourceDirectoryCallback()](#getSourceDirectoryCallback)
+* [getOutputDirectoryCallback()](#getOutputDirectoryCallback)
 
 * ### pStruct = getDefaultParameters()
 
@@ -40,5 +43,9 @@
   * Process all input files found.
   * Update and close log file.
   * Present any skipped or failed files to the user as a selectable list to copy to the clipboard.
+
+* ### showPathContextmenuCallback()
+* ### getSourceDirectoryCallback()
+* ### getOutputDirectoryCallback()
 
  
