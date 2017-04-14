@@ -10,6 +10,18 @@
 
     [[https://github.com/informaton/padaco/blob/master/help/batchprocess_screen.png]]
 
+    1.  Set duration of time to capture each feature value.
+   
+        [[https://github.com/informaton/padaco/blob/master/help/batchprocess_featureFunctionDuration.png]]
+
+    1.  Select feature functions to apply
+   
+        [[https://github.com/informaton/padaco/blob/master/help/batchprocess_featureFunctions.png]]
+
+    1.  Select maximum number of days to include per individual
+   
+        [[https://github.com/informaton/padaco/blob/master/help/batchprocess_daysAllowedPerSubject.png]]
+
 1. Place the mouse cursor over the _Last log file_ text to see its contents as a tooltip
 
     [[https://github.com/informaton/padaco/blob/master/help/batchprocess_tooltipLog.png]]
