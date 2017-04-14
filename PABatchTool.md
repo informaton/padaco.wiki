@@ -4,18 +4,19 @@
 
 1. [Input Directory](#getsourcedirectorycallback)
 1. [Output Directory](#getoutputdirectorycallback)
-1. Link directories
+1. [Link directories](#toggleoutputtoinputpathlinkagecallbackfcn)
 1. [Start](#startbatchprocesscallback)
 
 # API
 
 ## Methods
 
-* [getDefaultParameters()](#pstruct-\-getdefaultparameters)
 * [startBatchProcessCallback()](#startbatchprocesscallback)
 * [showPathContextmenuCallback()](#showpathcontextmenucallback)
 * [getSourceDirectoryCallback()](#getsourcedirectorycallback)
 * [getOutputDirectoryCallback()](#getoutputdirectorycallback)
+* [toggleOutputToInputPathLinkageCallbackFcn()](#toggleoutputtoinputpathlinkagecallbackfcn)
+* [getDefaultParameters()](#pstruct-\-getdefaultparameters)
 
 * ### pStruct = getDefaultParameters()
 
