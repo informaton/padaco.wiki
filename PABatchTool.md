@@ -27,15 +27,16 @@
 * [getOutputDirectoryCallback()](#getoutputdirectorycallback)
 * [toggleOutputToInputPathLinkageCallbackFcn()](#toggleoutputtoinputpathlinkagecallbackfcn)
 * [getDefaultParameters()](#pstruct-\-getdefaultparameters)
+* [prepLogFile()](#preplogfile)
 
 ### startBatchProcessCallback()
 
 * **Description**: Starts the batch process. 
 * **Setup**
-    * **BatchToolStarting** event notification sent with includes current settings.
-    * **isRunning** field set to _true_.
+    * _BatchToolStarting_ event notification sent with includes current settings.
+    * _isRunning_ field set to _true_.
     * Creates waitbar to display progress and provide option to cancel.
-    * Opens and prepare a log file by calling **_prepLogFile_** with current settings.
+    * Opens and prepare a log file by calling [_prepLogFile()_](#preplogfile) with current settings.
     * Create output folder structure and output file headers.
 * **Processing**
   * Process all input files found.
@@ -43,12 +44,17 @@
   * Update and close log file.
   * Present any skipped or failed files to the user as a selectable list to copy to the clipboard.
 
-* ### showPathContextmenuCallback()
-* ### getSourceDirectoryCallback()
-* ### getOutputDirectoryCallback()
-* ### toggleOutputToInputPathLinkageCallbackFcn()
+### prepLogFile()
+* `[logFID, logFullFilename] = prepLogFile(settings)`
+* **Description**: Prepares the current run's log file.
+
+### showPathContextmenuCallback()
+### getSourceDirectoryCallback()
+### getOutputDirectoryCallback()
+### toggleOutputToInputPathLinkageCallbackFcn()
  
-* ### pStruct = getDefaultParameters()
+
+### pStruct = getDefaultParameters()
 
   * **Description**
 
