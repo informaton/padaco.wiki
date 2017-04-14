@@ -10,17 +10,21 @@
 
     [[https://github.com/informaton/padaco/blob/master/help/batchprocess_screen.png]]
 
-    1.  Set duration of time to capture each feature value.
+    *  Set duration of time to capture each feature value.
    
         [[https://github.com/informaton/padaco/blob/master/help/batchprocess_featureFunctionDuration.png]]
 
-    1.  Select feature functions to apply
+    *  Select feature functions to apply
    
         [[https://github.com/informaton/padaco/blob/master/help/batchprocess_featureFunctions.png]]
 
-    1.  Select maximum number of days to include per individual
+    *  Select maximum number of days to include per individual
    
         [[https://github.com/informaton/padaco/blob/master/help/batchprocess_daysAllowedPerSubject.png]]
+
+    *  Right-click with the mouse when the cursor is placed over the text box adjacent to either the _Input Directory_ or _Output Directory_ buttons to reveal a contextmenu with the option to show the directory using the system file viewer.
+
+        [[https://github.com/informaton/padaco/blob/master/help/batchprocess_outputFolderContextmenu.png]]
 
 1. Click **Start** when ready
 
