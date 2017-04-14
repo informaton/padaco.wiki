@@ -24,11 +24,11 @@
 
 1. Click **Start** when ready
 
-  * A waitbar appears showing the batch process progress.
+   * A waitbar appears showing the batch process progress.
 
     [[https://github.com/informaton/padaco/blob/master/help/batchprocess_waitbar.png]]
 
-  * Press **Cancel** to stop the batch process prematurely.  
+   * Press **Cancel** to stop the batch process prematurely.  
 
     [[https://github.com/informaton/padaco/blob/master/help/batchprocess_cancel.png]]
 
