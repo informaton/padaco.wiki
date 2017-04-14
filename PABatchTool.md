@@ -1,11 +1,20 @@
 # Application flow
 
+## Widgets
+
 [[https://github.com/informaton/padaco/blob/master/help/batchprocess_screen.png]]
 
 1. [Input Directory](#getsourcedirectorycallback)
 1. [Output Directory](#getoutputdirectorycallback)
 1. [Link directories](#toggleoutputtoinputpathlinkagecallbackfcn)
 1. [Start](#startbatchprocesscallback)
+
+
+## Contextmenus
+
+ [[https://github.com/informaton/padaco/blob/master/help/batchprocess_outputFolderContextmenu.png]]
+
+* [showPathContextmenuCallback()](#showpathcontextmenucallback)
 
 # API
 
