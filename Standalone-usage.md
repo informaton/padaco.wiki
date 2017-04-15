@@ -1,13 +1,13 @@
 ## Load an accelerometer file
 
-Padaco uses the PAData class for analyzing accelerometry data.  To analyze an ActiLife generated comma separated values file named _710662t00c11secDataTable.csv_ from MATLAB, you would create a PAData object like this:
+Padaco uses the PAData class for analyzing accelerometry data.  To analyze an ActiLife generated comma separated values file named _7110662t00c11secDataTable.csv_ from MATLAB, you would create a PAData object like this:
 
-`dataObj = PAData('710662t00c11secDataTable.csv');`
+`dataObj = PAData('7110662t00c11secDataTable.csv');`
 
 Here is an what it looks like when instantiating the object from MATLAB's command line without the output suppressing semicolon:
 
-       >> dataObj = PAData('~/Data/GOALS/GOALS_postmerge/710662t00c11secDataTable.csv')
-       646813 rows loaded from ~/Data/GOALS/GOALS_postmerge/710662t00c11secDataTable.csv
+       >> dataObj = PAData('~/Data/GOALS/GOALS_postmerge/7110662t00c11secDataTable.csv')
+       646813 rows loaded from ~/Data/GOALS/GOALS_postmerge/7110662t00c11secDataTable.csv
 
        dataObj = 
 
@@ -23,9 +23,9 @@ Here is an what it looks like when instantiating the object from MATLAB's comman
                timeStamp: []
                      lux: [646813x1 double]
                startTime: '00:00:00'
-               startDate: '6/7/2013'
+               startDate: '6/7/2011'
                 stopTime: '11:40:13'
-                stopDate: '6/14/2013'
+                stopDate: '6/14/2011'
              durationSec: 646813
              dateTimeNum: [646813x1 double]
            startDatenums: []
@@ -37,7 +37,7 @@ Here is an what it looks like when instantiating the object from MATLAB's comman
                    scale: [1x1 struct]
                  visible: [1x1 struct]
                   yDelta: 50
-                 studyID: '710662'
+                 studyID: '7110662'
 
 ## Calculating feature vectors
 
