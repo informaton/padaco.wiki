@@ -17,9 +17,9 @@ Padaco uses the following numeric mapping to differentiate these states visually
 ## Classification methods
 The number of states that can be defined and the rules used to define them varies according to the activity classification used.  The following activity classification algorithms are currently available within Padaco.
 
-- Choi
-- Troiano
-- Moore
+- [[Wear vs non-wear: Choi]]
+- [[Wear vs non-wear: Troiano]]
+- [[Wear vs non-wear: Moore]]
 
 # PAData
 
