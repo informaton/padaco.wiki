@@ -1,12 +1,14 @@
-## For researchers
+# Researchers
+
+## Wear/non-wear
 
 - [[Activity state classification]]
 
+## Misc
 - [[Deriving counts]]
-
 - [[Exporting clusters to .csv files]]
 
-## For developers
+# Developers
 
 [[Adding feature functions]]
 
