@@ -1,4 +1,5 @@
 # Researchers
+- [[Standalone usage]]
 - [[Exporting clusters to .csv files]]
 
 # Research
