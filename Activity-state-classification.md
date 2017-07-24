@@ -1,3 +1,26 @@
+Activity classification, assigning raw and count data into separate categories of activity to include wear vs nonwear as well as active, inactive, napping, possible nonREM and REM sleep, is handled internally within the PAData class.
+
+Padaco uses the following numeric mapping to differentiate these states visually and when exporting results to file.
+
+## Activity states 
+
+ * ACTIVE = 35
+ * INACTIVE = 25
+ * NAP  = 20
+ * NREM =  15
+ * REMS = 10
+ * WEAR = 10
+ * NONWEAR = 5
+ * STUDYOVER = 0
+ * UNKNOWN = -1
+
+## Classification methods
+The number of states that can be defined and the rules used to define them varies according to the activity classification used.  The following activity classification algorithms are currently available within Padaco.
+
+- Choi
+- Troiano
+- Moore
+
 # PAData
 
 ## getActivityTags
