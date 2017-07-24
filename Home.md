@@ -1,12 +1,14 @@
 # Researchers
+- [[Exporting clusters to .csv files]]
 
+# Research
 ## Wear/non-wear
-
+- [[Troiano method]]
+- [[Choi algorithm]]
 - [[Activity state classification]]
 
 ## Misc
 - [[Deriving counts]]
-- [[Exporting clusters to .csv files]]
 
 # Developers
 
