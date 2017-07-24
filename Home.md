@@ -14,17 +14,7 @@
 
 [[Batch processing]]
 
-[API](http://informaton.github.io/padaco_api/index.html)
-
-[[Utility/helper programs]]
-
-# Classes 
-* [[PABatchTool]]
-* [[PACentroid]]  Tools for clustering feature sets produced from batch processing.
-* [[PAController]]
-* [[PAData]]
-* [[PAFitBit]] Incomplete
-* [[PASettings]]
-* [[PASimpleSettings]]
-* [[PAStatTool]] Padaco's batch results analysis controller
-* [[PAView]]
+## Application program interface links
+- [html](http://informaton.github.io/padaco_api/index.html)
+- [[Classes (wiki)|Classes]]
+- [[Utility/helper programs]]
