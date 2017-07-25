@@ -1,11 +1,11 @@
 # Contents
 - [Definition](#definition)
-- [Properties](#properties)
+- ## [Properties](#properties)
   - [Constant](#constant)
   - Public
   - Protected
-- [Functions](#methods)
-  - [Public](#public)
+- ## [Functions](#methods)
+  - [Public](#public-methods)
     - [PAData](#padata)
     - [correctedWindowRange](#correctedwindowrange)
     - [getCurUncorrectedWindowRange](#getcuruncorrectedwindowrange)
@@ -24,6 +24,8 @@
     - [](#)
     - [](#)
     - [](#)
+  - [Protected](#protected-methods)
+
   - [Static](#static-methods)
     - [loadPadacoRawBinFileHeader](#loadpadacorawbinfileheader)
     - [parseInfoTxt](#parseinfotxt)
@@ -76,7 +78,7 @@
 
 
 # Methods
-## Public
+## Public methods
 ### PAData (constructor)
     function obj = PAData(fullFilenameOrPath,pStruct)
 ### 
@@ -205,9 +207,9 @@
         %> determine the sample range for the current window.
         % =================================================================
 
-#### getAlignedFeatureVecs
+## Protected methods
 
-    [alignedFeatureVecs, alignedStartDateVecs] = getAlignedFeatureVecs(obj,featureFcn,signalTagLine,elapsedStartHour, intervalDurationHours)
+## Static methods
 
 # Properties
 ## Constant
