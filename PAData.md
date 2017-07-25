@@ -1,4 +1,5 @@
 # Contents
+- [Definition](#definition)
 - [Properties](#properties)
   - [Constant](#constant)
   - Public
@@ -25,6 +26,17 @@
     - [](#)
   - [Static](#static)
    getAlignedFeatureVecs
+
+# Definition
+    classdef PAData < handle
+    % ======================================================================
+    %> @brief Accelerometer data loading class.
+    % ======================================================================
+    %> @brief The PAData class helps loads and stores accelerometer data used in the
+    %> physical activity monitoring project.  The project is aimed at reducing
+    %> obesity and improving health in children.
+    % ======================================================================
+
 
 # Methods
 ## Public
