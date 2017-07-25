@@ -1,20 +1,173 @@
-* [Methods](#methods)
-* [Properties](#properties)
+# Contents
+- [Properties](#properties)
+  - [Constant](#constant)
+  - Public
+  - Protected
+- [Functions](#methods)
+  - [Public](#public)
+    - [PAData](#padata)
+    - [correctedWindowRange](#correctedwindowrange)
+    - [getCurUncorrectedWindowRange](#getcuruncorrectedwindowrange)
+    - [getSamplesPerWindow](#getsamplesperwindow)
+    - [getWindowSamplerate](#getwindowsamplerate)
+    - [getSampleRate](#getsamplerate)
+    - [getCountsPerMinute](#getcountsperminute)
+    - [getUsageClassificationRules](#getusageclassificationrules)
+    - [setUsageClassificationRules](#setusageclassificationrules)
+    - [getFrameRate](#getframerate)
+    - [getBinRate](#getbinrate)
+    - [getCurWindow](#getcurwindow)
+    - [setCurWindow](#setcurwindow)
+    - [](#)
+    - [](#)
+    - [](#)
+    - [](#)
+    - [](#)
+  - [Static](#static)
+   getAlignedFeatureVecs
 
-## Methods
+# Methods
+## Public
+### PAData (constructor)
+    function obj = PAData(fullFilenameOrPath,pStruct)
+### 
+###  getBinRate
+        function fs = getBinRate(obj)
+        % --------------------------------------------------------------------
+        %> @brief Returns the aggregate bin rate in units of aggregate bins/second.
+        %> @param obj Instance of PAData
+        %> @retval fs Aggregate bins per second.
+        % --------------------------------------------------------------------
+
+### setCurWindow
+        function curWindow = setCurWindow(obj,window)        
+        % --------------------------------------------------------------------
+        %> @brief Set the current window for the instance variable accelObj
+        %> (PAData)
+        %> @param obj Instance of PAData
+        %> @param window The window to set curWindow to.
+        %> @retval curWindow The current value of instance variable curWindow.
+        %> @note If the input argument for window is negative or exceeds
+        %> the maximum window value for the time series data, then it is not used
+        %> and the curWindow value is retained, and also returned.
+        % --------------------------------------------------------------------
+
+        
+### getCurWindow
+        function curWindow = getCurWindow(obj)
+        % --------------------------------------------------------------------
+        %> @brief Returns the current window.
+        %> @param obj Instance of PAData
+        %> @retval curWindow The current window;
+        % --------------------------------------------------------------------
+
+### getFrameRate
+        function fs = getFrameRate(obj)
+        % --------------------------------------------------------------------
+        %> @brief Returns the frame rate in units of frames/second.
+        %> @param obj Instance of PAData
+        %> @retval fs Frames rate in Hz.
+        % --------------------------------------------------------------------
+        
+### setUsageClassificationRules
+        function didSet = setUsageClassificationRules(this, ruleStruct)        
+        %> @brief Updates the usage state rules with an input struct.  
+        %> @param
+        %> @param
+
+### getUsageClassificationRules
+        function usageRules = getUsageClassificationRules(this)
+### getCountsPerMinute
+        function [x, varargout] = getCountsPerMinute(obj, signalToGet)
+### getSamplesPerWindow
+        function windowDur = getSamplesPerWindow(obj,structType)
+        % ======================================================================
+        %> @brief Returns the number of sample units (samples, bins, frames) for the
+        %> for the current window resolution (duration in seconds).
+        %> @param obj Instance of PAData.
+        %> @param structType Optional string identifying the type of data to obtain the
+        %> offset from.  Can be
+        %> @li @c timeSeries (default) - units are sample points
+        %> @li @c features - units are frames
+        %> @li @c bins - units are bins
+        %> @retval Number of samples, frames, or bins per window display;
+        %not necessarily an integer result; can be a fraction.
+        %> @note Calcuation based on instance variables windowDurSec and
+        %> sampleRate
+        function windowDur = getSamplesPerWindow(obj,structType)
+        
+
+### getWindowSamplerate
+        function windowRate = getWindowSamplerate(obj,structType)        
+        % --------------------------------------------------------------------
+        %> @brief Returns the sampling rate for the current window display selection
+        %> @param obj Instance of PAData
+        %> @param structType Optional string identifying the type of data to obtain the
+        %> offset from.  Can be
+        %> @li @c timeSeries (default) - sample units are sample points
+        %> @li @c features - sample units are frames
+        %> @li @c bins - sample units are bins
+        %> @retval Sample rate of the data being viewed in Hz.
+        % --------------------------------------------------------------------     
+
+###  getSampleRate        
+        function fs = getSampleRate(obj)
+        % --------------------------------------------------------------------
+        %> @brief Returns the samplerate of the x-axis accelerometer.
+        %> @param obj Instance of PAData
+        %> @retval fs Sample rate of the x-axis accelerometer.
+        % --------------------------------------------------------------------
+
+
+
+### getCurUncorrectedWindowRange
+        function windowRange = getCurUncorrectedWindowRange(obj,structType)
+        % ======================================================================
+        %> @brief Returns the current windows range
+        %> @param obj Instance of PAData.
+        %> @param structType Optional string identifying the type of data to obtain the
+        %> offset from.  Can be
+        %> @li @c timeSeries (default)
+        %> @li @c features
+        %> @li @c bins
+        %> @retval A 2x1 vector with start, stop range of the current window returned as
+        %> samples beginning with 1 for the first sample.
+        %> @note This uses instance variables windowDurSec, curWindow, and sampleRate to
+        %> determine the sample range for the current window.  The first
+        %> value is floored and the second is ceil'ed.
+        % =================================================================
+
+
+### correctedWindowRange
+        function correctedWindowRange = getCurWindowRange(obj,structType)
+        % ======================================================================
+        %> @brief Returns a structure of PAData's time series data.
+        %> @param obj Instance of PAData.
+        %> @param structType Optional string identifying the type of data to obtain the
+        %> offset from.  Can be
+        %> @li @c timeSeries (default)
+        %> @li @c features
+        %> @li @c bins
+        %> @retval A 2x1 vector with start, stop range of the current window returned as
+        %> samples beginning with 1 for the first sample.  The second value
+        %> (i.e. the stop sample) is capped at the current value of
+        %> getDurationSamples().
+        %> @note This uses instance variables windowDurSec, curWindow, and sampleRate to
+        %> determine the sample range for the current window.
+        % =================================================================
 
 #### getAlignedFeatureVecs
 
     [alignedFeatureVecs, alignedStartDateVecs] = getAlignedFeatureVecs(obj,featureFcn,signalTagLine,elapsedStartHour, intervalDurationHours)
 
-## Properties
-### Constant
+# Properties
+## Constant
 <dl>
     <dt>NUM_PSD_BANDS</dt>
     <dd>5</dd>
 </dl>
 
-### Public
+## Public
 <dl>
     <dt>accelType</dt>
     <dd>Type of acceleration stored can be
