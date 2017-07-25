@@ -1,4 +1,8 @@
-# create.pam_perday.sas [1]
+# Reference
+
+## SAS code (1)
+
+### create.pam_perday.sas
  
 
 > Macro \%nw defines the duration of non-wear periods as well as wear periods within a day based on user       
