@@ -25,7 +25,12 @@
     - [](#)
     - [](#)
   - [Protected](#protected-methods)
-
+    - [loadPadacoRawBinFile](#loadpadacorawbinfile)
+    - [loadRawActivityBinFile](#loadrawactivitybinfile)
+    - [getAllStruct](#getallstruct)
+    - [getCurrentStruct](#getcurrentstruct)
+    - [getCurrentDisplayStruct](#getcurrentdisplaystruct)
+    - [getCurrentOffsetStruct](#getcurrentoffsetstruct)
   - [Static](#static-methods)
     - [loadPadacoRawBinFileHeader](#loadpadacorawbinfileheader)
     - [parseInfoTxt](#parseinfotxt)
