@@ -145,6 +145,7 @@
 
 # Methods
 ## Public methods
+
 ### PAData (constructor)
     function obj = PAData(fullFilenameOrPath,pStruct)
 
