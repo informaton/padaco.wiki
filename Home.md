@@ -11,7 +11,7 @@
 - [[Deriving counts]]
 
 # Developers
-- [[Importing data]]
+- [[Importing data|Adding new data parsers]
 - [[Adding feature functions]]
 - [[Updating the GUI]]
 - [[Batch processing]]
