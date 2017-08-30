@@ -6,6 +6,18 @@
 # Overview
 Controller for results view.  Handles loading batch processed results, calculating the selected feature structures, and clustering them as applicable.  One of the real workhorse methods for clustering display is `plotCentroids`, which handles the upper and lower axes plotting when clustering is being applied.
 
+## Flow
+
+**PAStatTool** constructor with pathname of features exported via batch processing and widget settings (both optional)
+
+1.  Widget settings are merged with default settings (defaults overwritten where overlapping)
+   i. If 'useDatabase' flag is not present, it is set to false.  
+   i. 'useDatabase' flag must be true in order to run statistical analysis.
+1.  **\.setResultsDirectory**
+   i. If 'useCache' flag is true and a cache directory exists, then load data from the cached directory immediately.
+   i. Otherwise, process plot type selection, and wait until later to load data.
+
+
 # Events
 * UserCancel_Event - Fired when user cancels centroid clustering midway.
 * ProfileFieldSelectionChange_Event - Fired when a profile or database covariate is changed in the analysis figure.
