@@ -16,6 +16,10 @@ Controller for results view.  Handles loading batch processed results, calculati
 1.  **\.setResultsDirectory**  
     1. If `'useCache'` flag is true and a cache directory exists, then load data from the cached directory immediately.
     1. Process plot type selection
+      1. **.refreshCentroidsAndPlot()**
+          1. **.calcFeatureStruct()**
+              1. **.loadAlignedFeatures(usageFilename)** as applicable
+              1. **.loadAlignedFeatures(featuresFilename)** as applicable
 
 
 # Events
