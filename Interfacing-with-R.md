@@ -3,8 +3,8 @@ Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] thro
 <dl>
 <dt>Mac OSX</dt>
 <dd><ul>
-<li>The installer as puts links to R and Rscript in /usr/local/bin.</li>
-<li>If these are missing, you can run directly the copies in /Library/Frameworks/R.framework/Resources/</li>
+<li>/usr/local/bin/</li>
+<li>Alternatively: /Library/Frameworks/R.framework/Resources/</li>
 </ul></dd>
 <dt>Windows</dt>
 <dd><ul>
