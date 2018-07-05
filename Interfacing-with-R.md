@@ -1,0 +1,3 @@
+Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] through MATLAB.  For this to work, R must be installed on the same platform as Padaco.  For instructions on installing R, please visit the [[R home page|https://www.r-project.org/]] or go directly to one of their [[installation mirrors|https://cran.r-project.org/mirrors.html]].
+
+One R is installed, it most be located with Padaco.  Padaco will check R's default install location first, and if it does not find the R executable, will then prompt the user to locate it through a file explorer window.
