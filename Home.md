@@ -1,8 +1,8 @@
 # Researchers
 - [[Standalone usage]]
 - [[Exporting clusters to .csv files]]
+- [[Interfacing with R]]
 
-# Research
 ## Wear/non-wear  
 - [[Troiano method]]
 - [[Choi algorithm]]
