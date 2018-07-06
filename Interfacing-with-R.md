@@ -15,3 +15,8 @@ Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] thro
 <dd>/usr/lib/RScript</dd>
 </dl>
 One R is installed, it most be located with Padaco.  Padaco will check R's default install location first, and if it does not find the R executable, will then prompt the user to locate it through a file explorer window.
+
+## Troubleshooting
+
+* Error message: File or directory not found
+This can happen if R is not in your environment path.  To verify R is setup correctly for command line use, open a terminal window or command prompt (Windows) and type **R** and return on the keyboard.  If the R program launches, then this is not the problem you are facing.  If instead you get the message that the R program cannot be found then it is either not installed, or has not been added to your environment path.  See the following [[Stack Overflow post|https://stackoverflow.com/questions/44336345/running-r-from-mac-osx-terminal]] for further direction in this case.
