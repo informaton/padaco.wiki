@@ -18,5 +18,7 @@ One R is installed, it most be located with Padaco.  Padaco will check R's defau
 
 ## Troubleshooting
 
-* Error message: File or directory not found
-This can happen if R is not in your environment path.  To verify R is setup correctly for command line use, open a terminal window or command prompt (Windows) and type **R** and return on the keyboard.  If the R program launches, then this is not the problem you are facing.  If instead you get the message that the R program cannot be found then it is either not installed, or has not been added to your environment path.  See the following [[Stack Overflow post|https://stackoverflow.com/questions/44336345/running-r-from-mac-osx-terminal]] for further direction in this case.
+* Error message: _File or directory not found_
+* Possible reason:  **R** is not in your environment path.  
+
+  To verify R is setup correctly for command line use, open a terminal window or command prompt (Windows) and type **R** and return on the keyboard.  If the R program launches, then this is not the problem you are facing.  If instead you get the message that the R program cannot be found then it is either not installed, or has not been added to your environment path.  See the following [[Stack Overflow post|https://stackoverflow.com/questions/44336345/running-r-from-mac-osx-terminal]] for further direction in this case.
