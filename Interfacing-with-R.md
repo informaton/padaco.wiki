@@ -17,7 +17,7 @@ Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] thro
 <dd>/usr/lib/RScript</dd>
 </dl>
 
-Once **R** is installed, it's installation location must be identified with Padaco.  IF Padaco is unable to find **R**'s executable at the default location it will then prompt the user to locate it through a file explorer window.  **R**'s executable location is saved in the file tools/rscript.path and does not need to be identified again.  In the event that a new version of R is installed at a different location, you may either edit the rscript.path file and replace the current location with the new absolute file location or delete the rscript.path file and Padaco will lead you through the process of identifying **R**'s executable location as before.
+Once **R** is installed, it's installation location must be identified with Padaco.  IF Padaco is unable to find **R**'s executable at the default location it will then prompt the user to locate it through a file explorer window.  **R**'s executable location is saved in the file tools/rscript.path and does not need to be identified again.  In the event that a new version of R is installed at a different location, you may either edit the **_rscript.path_** file and replace the current location with the new absolute file location or delete the **_rscript.path_** file and Padaco will lead you through the process of identifying **R**'s executable location as before.
 
 ## Troubleshooting
 
