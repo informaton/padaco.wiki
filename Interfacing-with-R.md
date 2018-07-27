@@ -5,10 +5,20 @@
 
 ## Background
 
-Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] through a background command line or system interface calls.  
+Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] through a background command line or system interface calls.  The MATLAB file which wraps the calls to R scripts and returns command line output is **rcall.m** which is located in **_tools/_** subpath of Padaco's installation directory.
 
-### Syntax
 
+## Syntax
+
+_`output`_` = `**`rcall(`**_`filename`_**`)`**
+
+* _filename_
+ 
+  Absolute or relative filename of the R script to be called.
+
+* _output_ 
+
+  Optional output, which will contain any command line output resulting from calling the R script _filename_.  R scripts produce command line output with function calls like `cat()` and `print`.
 
 
 
