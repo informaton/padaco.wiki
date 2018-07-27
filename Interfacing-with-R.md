@@ -1,8 +1,7 @@
 Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] via background system calls. 
 
-1. [[Setup|setup]]
-2. [[Testing|testing]]
-3. [[Use|use]]
+1. [Setup](#setup)
+1. [Testing](#testing)
 4. [Troubleshooting](#troubleshooting)
 
 ## Setup
@@ -26,7 +25,26 @@ __R__ and <b>RScript</b> must be installed on the same platform as Padaco.  For 
 
 Once **R** is installed, it's installation location must be identified with Padaco.  IF Padaco is unable to find **R**'s executable at the default location it will then prompt the user to locate it through a file explorer window.  **R**'s executable location is saved in the file tools/rscript.path and does not need to be identified again.  In the event that a new version of R is installed at a different location, you may either edit the **_rscript.path_** file and replace the current location with the new absolute file location or delete the **_rscript.path_** file and Padaco will lead you through the process of identifying **R**'s executable location as before.
 
-# Troubleshooting
+## Testing
+
+### MATLAB command line
+
+1. Open MATLAB and navigate to Padaco's home directory.
+2. Change to the _tools_ path: `cd tools;`
+```matlab
+>> cd tools;
+```
+3. Run the interface script without any arguments: `rcall`
+```matlab
+>> rcall
+
+ans =
+
+    'Test 1 complete'
+
+>>
+```
+## Troubleshooting
 
 * Error message: _File or directory not found_
 * Possible reason:  **R** is not in your environment path.  
