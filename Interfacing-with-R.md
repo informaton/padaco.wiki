@@ -10,6 +10,19 @@ Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] thro
 
 ## Syntax
 
+_`output`_` = `**`rcall(`**_`filename`_**`);`**
+
+* _filename_
+ 
+  Absolute or relative filename of the R script to be called.  If left blank, the demonstration file **test1.R** will be used.
+
+* _output_ 
+
+  Optional output, which will contain any command line output resulting from calling the R script _filename_.  R scripts produce command line output with function calls like `cat()` and `print`.
+
+The semicolon (**;**) suppresses MATLAB from displaying the result of rcall on the command window.  Remove the semicolon to see the result of `output` immediately.  
+
+
 _`output`_` = `**`rcall(`**_`filename`_**`)`**
 
 * _filename_
@@ -19,6 +32,7 @@ _`output`_` = `**`rcall(`**_`filename`_**`)`**
 * _output_ 
 
   Optional output, which will contain any command line output resulting from calling the R script _filename_.  R scripts produce command line output with function calls like `cat()` and `print`.
+
 
 
 
