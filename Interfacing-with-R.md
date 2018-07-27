@@ -3,7 +3,7 @@ Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] via 
 1. [[Setup|setup]]
 2. [[Testing|testing]]
 3. [[Use|use]]
-4. [[Troubleshooting|#troubleshooting]]
+4. [Troubleshooting](#troubleshooting)
 
 ## Setup
 
