@@ -1,8 +1,16 @@
-Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] via background system calls. 
-
+1. [Background](#background)
 1. [Setup](#setup)
 1. [Testing](#testing)
 4. [Troubleshooting](#troubleshooting)
+
+## Background
+
+Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] through a background command line or system interface calls.  
+
+### Syntax
+
+
+
 
 ## Setup
 
