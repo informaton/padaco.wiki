@@ -1,3 +1,5 @@
+## Setup
+
 Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] through MATLAB.  For this to work, __R__ and the helper tool <b>RScript</b> must be installed on the same platform as Padaco.  For instructions on installing R, please visit the [[R home page|https://www.r-project.org/]] or go directly to one of their [[installation mirrors|https://cran.r-project.org/mirrors.html]].  For information on RScript and its installation for various operating systems, please see the [[R installation page|https://cran.r-project.org/doc/manuals/r-release/R-admin.html]].
 
 <dl>
@@ -14,7 +16,8 @@ Padaco provides a means of calling [[R scripts|https://www.r-project.org/]] thro
 <dt>Linux</dt>
 <dd>/usr/lib/RScript</dd>
 </dl>
-One R is installed, it most be located with Padaco.  Padaco will check R's default install location first, and if it does not find the R executable, will then prompt the user to locate it through a file explorer window.
+
+Once **R** is installed, it's installation location must be identified with Padaco.  IF Padaco is unable to find **R**'s executable at the default location it will then prompt the user to locate it through a file explorer window.  **R**'s executable location is saved in the file tools/rscript.path and does not need to be identified again.  In the event that a new version of R is installed at a different location, you may either edit the rscript.path file and replace the current location with the new absolute file location or delete the rscript.path file and Padaco will lead you through the process of identifying **R**'s executable location as before.
 
 ## Troubleshooting
 
