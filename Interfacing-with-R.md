@@ -33,9 +33,6 @@ _`output`_` = `**`rcall(`**_`filename`_**`)`**
 
   Optional output, which will contain any command line output resulting from calling the R script _filename_.  R scripts produce command line output with function calls like `cat()` and `print`.
 
-
-
-
 ## Setup
 
 __R__ and <b>RScript</b> must be installed on the same platform as Padaco.  For instructions on installing R, please visit the [[R home page|https://www.r-project.org/]] or go directly to one of their [[installation mirrors|https://cran.r-project.org/mirrors.html]].  For information on RScript and its installation for various operating systems, please see the [[R installation page|https://cran.r-project.org/doc/manuals/r-release/R-admin.html]].
@@ -85,7 +82,9 @@ ans =
 
 * Rscript execution error: No such file or directory
 * Possible reason:  **R** and **Rscript** are for different versions, and **Rscript** is not able to find the version of **R** that it is expecting.
-* Verification step: Run Rscript from the command line with the _--verbose_ option to determine which R version is being called.  Verify that the R version is indeed at the location specified.  
-* Solution: 
+* Verification steps: 
+  * Run Rscript from the command line with the _--verbose_ option to determine which R version is being called.  
+  * Verify that the R version is indeed at the location specified.  
+  * If it is not you can either fix the issue by trying the steps above: a clean install of R.  Or you can remove the Rscript alias and create a new alias (symbolic link) in its place which identifies the correct Rscript file.
 
 
