@@ -1,3 +1,6 @@
+# Sample data
+- [.zip](https://web.stanford.edu/~hyatt4/content/software/padaco/sampleData.zip) (~55 MB) Contains both ASCII and raw (.gt3x) binary formats.
+
 # Researchers
 - [[Standalone usage]]
 - [[Exporting clusters to .csv files]]
@@ -7,6 +10,8 @@
 - [[Troiano method]]
 - [[Choi algorithm]]
 - [[Activity state classification]]
+
+
 ## Misc
 - [[Deriving counts]]
 
