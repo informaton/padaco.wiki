@@ -1,5 +1,5 @@
 # Update the figure
-1. Open padaco.fig with GUIDE
+1. Open [[padacoFig]].fig with GUIDE
 1. Add the widgets you want and set a unique `tag`.  
 
 # Update the code
