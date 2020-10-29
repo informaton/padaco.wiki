@@ -15,7 +15,7 @@ Let's add the [Median Absolute Deviation (MAD)](https://en.wikipedia.org/wiki/Me
 
 1. Edit PAData.extractFeature() and add the MAD function.
 
-  1. Update the comment section, directly above extractFeature function prototype, with the new feature function like this:
+  1. Update the comment section, directly above the `extractFeature` function prototype, with the new feature function like this:
 >        ...
 >        %> - c mean
 >        %> - c mad        
