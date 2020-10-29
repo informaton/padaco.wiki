@@ -5,7 +5,7 @@ Feature functions may be added to Padaco by editing the source code*.  Here is a
 
 Let's add the [Median Absolute Deviation (MAD)](https://en.wikipedia.org/wiki/Median_absolute_deviation) as a new feature function to Padaco.  
 
-1. Edit PAData.getFeatureDescriptionStruct()** and add
+1. Edit PASensorData.getFeatureDescriptionStruct()** and add
 `featureStruct.mad = 'Median Absolute Deviation';` between the mean and median struct entries.  The modified code will like like this:
 >      function [featureStruct, varargout] = getFeatureDescriptionStruct()
 >           featureStruct.mean = 'Mean';
@@ -13,7 +13,7 @@ Let's add the [Median Absolute Deviation (MAD)](https://en.wikipedia.org/wiki/Me
 >           featureStruct.median = 'Median';
 >           ... 
 
-1. Edit PAData.extractFeature() and add the MAD function.
+1. Edit PASensorData.extractFeature() and add the MAD function.
 
   1. Update the comment section, directly above the `extractFeature` function prototype, with the new feature function like this:
 >        ...
@@ -49,4 +49,4 @@ The remedy for this is left as an exercise to the reader. Or to see the author's
 
 *Currently there is no way to add new feature functions to the standalone, compiled executable.  
 
-**Note The notation PAData.getFeatureDescriptionStruct() represents the convention <Class name>.<member function>.  In practice, the PAData.m file will need to be opened, and the getFeatureDescriptionStruct function located in order to make the mentioned changes.  
+**Note The notation PASensorData.getFeatureDescriptionStruct() represents the convention <Class name>.<member function>.  In practice, the PASensorData.m file will need to be opened, and the getFeatureDescriptionStruct function located in order to make the mentioned changes.  
