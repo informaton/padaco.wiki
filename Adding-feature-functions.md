@@ -49,4 +49,4 @@ The remedy for this is left as an exercise to the reader. Or to see the author's
 
 *Currently there is no way to add new feature functions to the standalone, compiled executable.  
 
-**Note The notation PASensorData.getFeatureDescriptionStruct() represents the convention <Class name>.<member function>.  In practice, the PASensorData.m file will need to be opened, and the getFeatureDescriptionStruct function located in order to make the mentioned changes.  
+**Note The notation PASensorData.getFeatureDescriptionStruct() represents the convention \<Class name\>.\<member function\>.  In practice, the PASensorData.m file will need to be opened, and the getFeatureDescriptionStruct function located in order to make the mentioned changes.  
